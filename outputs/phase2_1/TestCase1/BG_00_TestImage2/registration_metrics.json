@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "method_used": "ecc_affine+ecc_homography",
+  "transform_type": "homography",
+  "working_size_wh": [
+    1000,
+    750
+  ],
+  "orb_good_matches": 16,
+  "orb_inliers": 4,
+  "inlier_ratio": 0.25,
+  "ecc_correlation": 0.6391,
+  "gradient_ncc": 0.5337,
+  "edge_overlap_score": 0.7019,
+  "failure_reason": null
+}

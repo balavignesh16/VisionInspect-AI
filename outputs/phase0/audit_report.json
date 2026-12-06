@@ -1,0 +1,1175 @@
+{
+  "cases": [
+    {
+      "case_name": "TestCase1",
+      "json_mask_key": "Mask_00_00.bmp",
+      "resolved_mask_filename": "Mask_00_00.bmp",
+      "mask_key_matches_filename": true,
+      "mapped_component_count": 32,
+      "cad_and_mask_dimensions_match": true,
+      "mask_channels_identical": false,
+      "stencil_channel_index": 2,
+      "stencil_channel_label": "R",
+      "all_json_stencils_present_in_mask": false,
+      "missing_json_stencils": [
+        29,
+        30,
+        31
+      ],
+      "unmapped_nonzero_mask_stencils": [],
+      "images": [
+        {
+          "filename": "FG_00.png",
+          "relative_path": "FG_00.png",
+          "file_size_bytes": 4756494,
+          "width": 4032,
+          "height": 3024,
+          "channels": 4,
+          "pil_mode": "RGBA",
+          "cv2_shape": [
+            3024,
+            4032,
+            4
+          ],
+          "dtype": "uint8",
+          "has_alpha_channel": true,
+          "alpha_min_max": [
+            255,
+            255
+          ]
+        },
+        {
+          "filename": "Mask_00_00.bmp",
+          "relative_path": "Mask_00_00.bmp",
+          "file_size_bytes": 48771126,
+          "width": 4032,
+          "height": 3024,
+          "channels": 3,
+          "pil_mode": "RGB",
+          "cv2_shape": [
+            3024,
+            4032,
+            3
+          ],
+          "dtype": "uint8",
+          "has_alpha_channel": false,
+          "alpha_min_max": null
+        },
+        {
+          "filename": "BG_00.png",
+          "relative_path": "BG_00.png",
+          "file_size_bytes": 6317610,
+          "width": 4032,
+          "height": 3024,
+          "channels": 4,
+          "pil_mode": "RGBA",
+          "cv2_shape": [
+            3024,
+            4032,
+            4
+          ],
+          "dtype": "uint8",
+          "has_alpha_channel": true,
+          "alpha_min_max": [
+            255,
+            255
+          ]
+        },
+        {
+          "filename": "BG_00_TestImage.png",
+          "relative_path": "BG_00_TestImage.png",
+          "file_size_bytes": 5424269,
+          "width": 4032,
+          "height": 3024,
+          "channels": 4,
+          "pil_mode": "RGBA",
+          "cv2_shape": [
+            3024,
+            4032,
+            4
+          ],
+          "dtype": "uint8",
+          "has_alpha_channel": true,
+          "alpha_min_max": [
+            255,
+            255
+          ]
+        },
+        {
+          "filename": "BG_00_TestImage2.png",
+          "relative_path": "BG_00_TestImage2.png",
+          "file_size_bytes": 5512418,
+          "width": 4032,
+          "height": 3024,
+          "channels": 4,
+          "pil_mode": "RGBA",
+          "cv2_shape": [
+            3024,
+            4032,
+            4
+          ],
+          "dtype": "uint8",
+          "has_alpha_channel": true,
+          "alpha_min_max": [
+            0,
+            255
+          ]
+        },
+        {
+          "filename": "BG_00_TestImage3.png",
+          "relative_path": "BG_00_TestImage3.png",
+          "file_size_bytes": 7236647,
+          "width": 4032,
+          "height": 3024,
+          "channels": 4,
+          "pil_mode": "RGBA",
+          "cv2_shape": [
+            3024,
+            4032,
+            4
+          ],
+          "dtype": "uint8",
+          "has_alpha_channel": true,
+          "alpha_min_max": [
+            255,
+            255
+          ]
+        }
+      ],
+      "mask_channels": [
+        {
+          "channel_index": 0,
+          "channel_label_bgr": "B",
+          "unique_values": [
+            0
+          ],
+          "unique_count": 1,
+          "min_value": 0,
+          "max_value": 0
+        },
+        {
+          "channel_index": 1,
+          "channel_label_bgr": "G",
+          "unique_values": [
+            0
+          ],
+          "unique_count": 1,
+          "min_value": 0,
+          "max_value": 0
+        },
+        {
+          "channel_index": 2,
+          "channel_label_bgr": "R",
+          "unique_values": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            32
+          ],
+          "unique_count": 30,
+          "min_value": 0,
+          "max_value": 32
+        }
+      ],
+      "components": [
+        {
+          "stencil_value": 1,
+          "name": "side_cover",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 4333,
+          "area_percent": 0.0355,
+          "bbox_xywh": [
+            1254,
+            192,
+            1821,
+            1929
+          ]
+        },
+        {
+          "stencil_value": 2,
+          "name": "box",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 2672169,
+          "area_percent": 21.916,
+          "bbox_xywh": [
+            1254,
+            193,
+            1821,
+            1928
+          ]
+        },
+        {
+          "stencil_value": 3,
+          "name": "slanted_plate",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 358,
+          "area_percent": 0.0029,
+          "bbox_xywh": [
+            1404,
+            918,
+            1379,
+            1139
+          ]
+        },
+        {
+          "stencil_value": 4,
+          "name": "small_washer_2",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 700,
+          "area_percent": 0.0057,
+          "bbox_xywh": [
+            1405,
+            878,
+            1531,
+            1180
+          ]
+        },
+        {
+          "stencil_value": 5,
+          "name": "small_washer_1",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 531,
+          "area_percent": 0.0044,
+          "bbox_xywh": [
+            1517,
+            633,
+            1266,
+            1424
+          ]
+        },
+        {
+          "stencil_value": 6,
+          "name": "large_washer_5",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 14443,
+          "area_percent": 0.1185,
+          "bbox_xywh": [
+            1405,
+            879,
+            1530,
+            1177
+          ]
+        },
+        {
+          "stencil_value": 7,
+          "name": "large_washer_4",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 25535,
+          "area_percent": 0.2094,
+          "bbox_xywh": [
+            1243,
+            888,
+            1621,
+            1155
+          ]
+        },
+        {
+          "stencil_value": 8,
+          "name": "large_washer_3",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 12775,
+          "area_percent": 0.1048,
+          "bbox_xywh": [
+            1262,
+            879,
+            1673,
+            1213
+          ]
+        },
+        {
+          "stencil_value": 9,
+          "name": "large_washer_2",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 17200,
+          "area_percent": 0.1411,
+          "bbox_xywh": [
+            1554,
+            633,
+            1095,
+            1420
+          ]
+        },
+        {
+          "stencil_value": 10,
+          "name": "large_washer_1",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 23418,
+          "area_percent": 0.1921,
+          "bbox_xywh": [
+            2658,
+            879,
+            277,
+            255
+          ]
+        },
+        {
+          "stencil_value": 11,
+          "name": "M10_nuts_5",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 291,
+          "area_percent": 0.0024,
+          "bbox_xywh": [
+            1450,
+            961,
+            1387,
+            1096
+          ]
+        },
+        {
+          "stencil_value": 12,
+          "name": "M10_nuts_4",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 211,
+          "area_percent": 0.0017,
+          "bbox_xywh": [
+            2079,
+            633,
+            674,
+            1409
+          ]
+        },
+        {
+          "stencil_value": 13,
+          "name": "M10_nuts_3",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 199,
+          "area_percent": 0.0016,
+          "bbox_xywh": [
+            1243,
+            890,
+            1674,
+            1098
+          ]
+        },
+        {
+          "stencil_value": 14,
+          "name": "M10_nuts_2",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 72,
+          "area_percent": 0.0006,
+          "bbox_xywh": [
+            1261,
+            888,
+            445,
+            1204
+          ]
+        },
+        {
+          "stencil_value": 15,
+          "name": "M10_nuts_1",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 105,
+          "area_percent": 0.0009,
+          "bbox_xywh": [
+            2589,
+            1883,
+            173,
+            143
+          ]
+        },
+        {
+          "stencil_value": 16,
+          "name": "M8_nuts_3",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 6916,
+          "area_percent": 0.0567,
+          "bbox_xywh": [
+            1450,
+            634,
+            1198,
+            1421
+          ]
+        },
+        {
+          "stencil_value": 17,
+          "name": "M8_nuts_6",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 267,
+          "area_percent": 0.0022,
+          "bbox_xywh": [
+            2494,
+            659,
+            423,
+            1383
+          ]
+        },
+        {
+          "stencil_value": 18,
+          "name": "M8_nuts_5",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 114,
+          "area_percent": 0.0009,
+          "bbox_xywh": [
+            2143,
+            1104,
+            725,
+            914
+          ]
+        },
+        {
+          "stencil_value": 19,
+          "name": "M8_nuts_4",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 84,
+          "area_percent": 0.0007,
+          "bbox_xywh": [
+            2080,
+            1470,
+            180,
+            158
+          ]
+        },
+        {
+          "stencil_value": 20,
+          "name": "M8_nuts_1",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 394,
+          "area_percent": 0.0032,
+          "bbox_xywh": [
+            1244,
+            659,
+            1672,
+            1432
+          ]
+        },
+        {
+          "stencil_value": 21,
+          "name": "M8_nuts_2",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 109,
+          "area_percent": 0.0009,
+          "bbox_xywh": [
+            1261,
+            889,
+            451,
+            1164
+          ]
+        },
+        {
+          "stencil_value": 22,
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 20258,
+          "area_percent": 0.1661,
+          "bbox_xywh": [
+            2589,
+            1883,
+            173,
+            159
+          ]
+        },
+        {
+          "stencil_value": 23,
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 24811,
+          "area_percent": 0.2035,
+          "bbox_xywh": [
+            2080,
+            1471,
+            180,
+            182
+          ]
+        },
+        {
+          "stencil_value": 24,
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 30763,
+          "area_percent": 0.2523,
+          "bbox_xywh": [
+            2494,
+            660,
+            422,
+            464
+          ]
+        },
+        {
+          "stencil_value": 25,
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 31493,
+          "area_percent": 0.2583,
+          "bbox_xywh": [
+            1450,
+            962,
+            191,
+            213
+          ]
+        },
+        {
+          "stencil_value": 26,
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 20102,
+          "area_percent": 0.1649,
+          "bbox_xywh": [
+            1555,
+            1931,
+            157,
+            160
+          ]
+        },
+        {
+          "stencil_value": 27,
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 3107,
+          "area_percent": 0.0255,
+          "bbox_xywh": [
+            1244,
+            889,
+            36,
+            131
+          ]
+        },
+        {
+          "stencil_value": 28,
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 18,
+          "area_percent": 0.0001,
+          "bbox_xywh": [
+            2575,
+            659,
+            16,
+            63
+          ]
+        },
+        {
+          "stencil_value": 29,
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+          "node_id": 0,
+          "present_in_mask": false,
+          "pixel_count": 0,
+          "area_percent": 0.0,
+          "bbox_xywh": null
+        },
+        {
+          "stencil_value": 30,
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+          "node_id": 0,
+          "present_in_mask": false,
+          "pixel_count": 0,
+          "area_percent": 0.0,
+          "bbox_xywh": null
+        },
+        {
+          "stencil_value": 31,
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+          "node_id": 0,
+          "present_in_mask": false,
+          "pixel_count": 0,
+          "area_percent": 0.0,
+          "bbox_xywh": null
+        },
+        {
+          "stencil_value": 32,
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 5565,
+          "area_percent": 0.0456,
+          "bbox_xywh": [
+            2494,
+            660,
+            97,
+            64
+          ]
+        }
+      ]
+    },
+    {
+      "case_name": "TestCase2",
+      "json_mask_key": "0000_00.bmp",
+      "resolved_mask_filename": "Mask_00_00.bmp",
+      "mask_key_matches_filename": false,
+      "mapped_component_count": 32,
+      "cad_and_mask_dimensions_match": true,
+      "mask_channels_identical": false,
+      "stencil_channel_index": 2,
+      "stencil_channel_label": "R",
+      "all_json_stencils_present_in_mask": false,
+      "missing_json_stencils": [
+        1,
+        3,
+        6,
+        10,
+        12,
+        13,
+        18,
+        20,
+        26,
+        27
+      ],
+      "unmapped_nonzero_mask_stencils": [],
+      "images": [
+        {
+          "filename": "FG_00.png",
+          "relative_path": "TestCase2/FG_00.png",
+          "file_size_bytes": 2854266,
+          "width": 2902,
+          "height": 2176,
+          "channels": 4,
+          "pil_mode": "RGBA",
+          "cv2_shape": [
+            2176,
+            2902,
+            4
+          ],
+          "dtype": "uint8",
+          "has_alpha_channel": true,
+          "alpha_min_max": [
+            255,
+            255
+          ]
+        },
+        {
+          "filename": "Mask_00_00.bmp",
+          "relative_path": "TestCase2/Mask_00_00.bmp",
+          "file_size_bytes": 25259062,
+          "width": 2902,
+          "height": 2176,
+          "channels": 3,
+          "pil_mode": "RGB",
+          "cv2_shape": [
+            2176,
+            2902,
+            3
+          ],
+          "dtype": "uint8",
+          "has_alpha_channel": false,
+          "alpha_min_max": null
+        },
+        {
+          "filename": "BG_00.png",
+          "relative_path": "TestCase2/BG_00.png",
+          "file_size_bytes": 5790228,
+          "width": 2902,
+          "height": 2176,
+          "channels": 4,
+          "pil_mode": "RGBA",
+          "cv2_shape": [
+            2176,
+            2902,
+            4
+          ],
+          "dtype": "uint8",
+          "has_alpha_channel": true,
+          "alpha_min_max": [
+            255,
+            255
+          ]
+        }
+      ],
+      "mask_channels": [
+        {
+          "channel_index": 0,
+          "channel_label_bgr": "B",
+          "unique_values": [
+            0
+          ],
+          "unique_count": 1,
+          "min_value": 0,
+          "max_value": 0
+        },
+        {
+          "channel_index": 1,
+          "channel_label_bgr": "G",
+          "unique_values": [
+            0
+          ],
+          "unique_count": 1,
+          "min_value": 0,
+          "max_value": 0
+        },
+        {
+          "channel_index": 2,
+          "channel_label_bgr": "R",
+          "unique_values": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            8,
+            9,
+            11,
+            14,
+            15,
+            16,
+            17,
+            19,
+            21,
+            22,
+            23,
+            24,
+            25,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "unique_count": 23,
+          "min_value": 0,
+          "max_value": 32
+        }
+      ],
+      "components": [
+        {
+          "stencil_value": 1,
+          "name": "Side cover 2",
+          "node_id": 0,
+          "present_in_mask": false,
+          "pixel_count": 0,
+          "area_percent": 0.0,
+          "bbox_xywh": null
+        },
+        {
+          "stencil_value": 2,
+          "name": "Side cover-1",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 543870,
+          "area_percent": 8.6127,
+          "bbox_xywh": [
+            1038,
+            622,
+            877,
+            698
+          ]
+        },
+        {
+          "stencil_value": 3,
+          "name": "Large_washer-2",
+          "node_id": 0,
+          "present_in_mask": false,
+          "pixel_count": 0,
+          "area_percent": 0.0,
+          "bbox_xywh": null
+        },
+        {
+          "stencil_value": 4,
+          "name": "Large_washer-3",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 40,
+          "area_percent": 0.0006,
+          "bbox_xywh": [
+            547,
+            1337,
+            39,
+            132
+          ]
+        },
+        {
+          "stencil_value": 5,
+          "name": "Large_washer-4",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 37,
+          "area_percent": 0.0006,
+          "bbox_xywh": [
+            504,
+            435,
+            38,
+            125
+          ]
+        },
+        {
+          "stencil_value": 6,
+          "name": "Large_washer-5",
+          "node_id": 0,
+          "present_in_mask": false,
+          "pixel_count": 0,
+          "area_percent": 0.0,
+          "bbox_xywh": null
+        },
+        {
+          "stencil_value": 7,
+          "name": "Large_washer-1",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 58,
+          "area_percent": 0.0009,
+          "bbox_xywh": [
+            547,
+            1332,
+            27,
+            136
+          ]
+        },
+        {
+          "stencil_value": 8,
+          "name": "Small_Washer_2",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 1513,
+          "area_percent": 0.024,
+          "bbox_xywh": [
+            534,
+            288,
+            1839,
+            1324
+          ]
+        },
+        {
+          "stencil_value": 9,
+          "name": "Small_Washer_1",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 1000,
+          "area_percent": 0.0158,
+          "bbox_xywh": [
+            504,
+            413,
+            1411,
+            907
+          ]
+        },
+        {
+          "stencil_value": 10,
+          "name": "Nuts_M10_5",
+          "node_id": 0,
+          "present_in_mask": false,
+          "pixel_count": 0,
+          "area_percent": 0.0,
+          "bbox_xywh": null
+        },
+        {
+          "stencil_value": 11,
+          "name": "Nuts_M10_4",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 24,
+          "area_percent": 0.0004,
+          "bbox_xywh": [
+            547,
+            1359,
+            28,
+            109
+          ]
+        },
+        {
+          "stencil_value": 12,
+          "name": "Nuts_M10_3",
+          "node_id": 0,
+          "present_in_mask": false,
+          "pixel_count": 0,
+          "area_percent": 0.0,
+          "bbox_xywh": null
+        },
+        {
+          "stencil_value": 13,
+          "name": "Nuts_M10_2",
+          "node_id": 0,
+          "present_in_mask": false,
+          "pixel_count": 0,
+          "area_percent": 0.0,
+          "bbox_xywh": null
+        },
+        {
+          "stencil_value": 14,
+          "name": "Nuts_M10_1",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 60,
+          "area_percent": 0.001,
+          "bbox_xywh": [
+            504,
+            413,
+            41,
+            147
+          ]
+        },
+        {
+          "stencil_value": 15,
+          "name": "Bolts_M10_5",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 4292,
+          "area_percent": 0.068,
+          "bbox_xywh": [
+            548,
+            1163,
+            1324,
+            305
+          ]
+        },
+        {
+          "stencil_value": 16,
+          "name": "Bolts_M10_4",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 1746,
+          "area_percent": 0.0276,
+          "bbox_xywh": [
+            534,
+            288,
+            1838,
+            1324
+          ]
+        },
+        {
+          "stencil_value": 17,
+          "name": "Bolts_M10_3",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 787,
+          "area_percent": 0.0125,
+          "bbox_xywh": [
+            539,
+            413,
+            1377,
+            908
+          ]
+        },
+        {
+          "stencil_value": 18,
+          "name": "Bolts_M10_2",
+          "node_id": 0,
+          "present_in_mask": false,
+          "pixel_count": 0,
+          "area_percent": 0.0,
+          "bbox_xywh": null
+        },
+        {
+          "stencil_value": 19,
+          "name": "Bolts_M10_1",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 4752,
+          "area_percent": 0.0753,
+          "bbox_xywh": [
+            505,
+            413,
+            81,
+            1055
+          ]
+        },
+        {
+          "stencil_value": 20,
+          "name": "Nuts_M8_6",
+          "node_id": 0,
+          "present_in_mask": false,
+          "pixel_count": 0,
+          "area_percent": 0.0,
+          "bbox_xywh": null
+        },
+        {
+          "stencil_value": 21,
+          "name": "Nuts_M8_5",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 66,
+          "area_percent": 0.001,
+          "bbox_xywh": [
+            1080,
+            1167,
+            116,
+            134
+          ]
+        },
+        {
+          "stencil_value": 22,
+          "name": "Nuts_M8_4",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 122,
+          "area_percent": 0.0019,
+          "bbox_xywh": [
+            539,
+            414,
+            1333,
+            881
+          ]
+        },
+        {
+          "stencil_value": 23,
+          "name": "Nuts_M8_3",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 129,
+          "area_percent": 0.002,
+          "bbox_xywh": [
+            580,
+            650,
+            613,
+            812
+          ]
+        },
+        {
+          "stencil_value": 24,
+          "name": "Nuts_M8_2",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 2267,
+          "area_percent": 0.0359,
+          "bbox_xywh": [
+            535,
+            288,
+            1837,
+            1324
+          ]
+        },
+        {
+          "stencil_value": 25,
+          "name": "Nuts_M8_1",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 30,
+          "area_percent": 0.0005,
+          "bbox_xywh": [
+            540,
+            429,
+            6,
+            119
+          ]
+        },
+        {
+          "stencil_value": 26,
+          "name": "Bolts_M8_6",
+          "node_id": 0,
+          "present_in_mask": false,
+          "pixel_count": 0,
+          "area_percent": 0.0,
+          "bbox_xywh": null
+        },
+        {
+          "stencil_value": 27,
+          "name": "Bolts_M8_5",
+          "node_id": 0,
+          "present_in_mask": false,
+          "pixel_count": 0,
+          "area_percent": 0.0,
+          "bbox_xywh": null
+        },
+        {
+          "stencil_value": 28,
+          "name": "Bolts_M8_4",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 11937,
+          "area_percent": 0.189,
+          "bbox_xywh": [
+            580,
+            1167,
+            616,
+            290
+          ]
+        },
+        {
+          "stencil_value": 29,
+          "name": "Bolts_M8_3",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 11617,
+          "area_percent": 0.184,
+          "bbox_xywh": [
+            540,
+            423,
+            1332,
+            872
+          ]
+        },
+        {
+          "stencil_value": 30,
+          "name": "Bolts_M8_2",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 12172,
+          "area_percent": 0.1928,
+          "bbox_xywh": [
+            1073,
+            651,
+            120,
+            136
+          ]
+        },
+        {
+          "stencil_value": 31,
+          "name": "Bolts_M8_1",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 12333,
+          "area_percent": 0.1953,
+          "bbox_xywh": [
+            1766,
+            658,
+            123,
+            134
+          ]
+        },
+        {
+          "stencil_value": 32,
+          "name": "Box",
+          "node_id": 0,
+          "present_in_mask": true,
+          "pixel_count": 1683406,
+          "area_percent": 26.6583,
+          "bbox_xywh": [
+            535,
+            288,
+            1837,
+            1324
+          ]
+        }
+      ]
+    }
+  ]
+}

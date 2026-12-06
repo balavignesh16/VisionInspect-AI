@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Duplicate root-level archive (canonical dataset is data/raw/AI_sample_CAD/)
+/AI_sample_CAD/
+
+# Runtime app exports & temporary artifacts
+outputs/app/
+*.tmp
+*.log
+
+# Exclude bulky full-resolution generated PNGs (reproducible via CLI)
+outputs/phase0/*/component_masks/
+outputs/phase0/*/cad_*.png
+outputs/phase0/*/mask_colorized.png
+outputs/phase1/**/*.png
+outputs/phase2/**/*.png
+outputs/phase2_1/**/*.png
+
+# Preserve representative visual evidence & diagnostic strips
+!outputs/phase0/*/contact_sheet.png
+!outputs/phase0/*/component_area_stats.png
+!outputs/phase2/diagnostics/*.png
+!outputs/phase2_1/diagnostics/*.png
+!outputs/phase2_1/TestCase1/BG_00/annotated_real.png
+!outputs/phase2_1/TestCase2/BG_00/annotated_real.png
+!outputs/phase2_1/TestCase2/BG_00/registration_overlay.png

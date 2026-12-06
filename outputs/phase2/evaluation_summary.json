@@ -1,0 +1,377 @@
+{
+  "overall": {
+    "evaluable_gt_count": 56,
+    "decided_count": 47,
+    "uncertain_or_other_count": 9,
+    "coverage": 0.8393,
+    "confusion_matrix": {
+      "tp": 34,
+      "fp": 0,
+      "tn": 3,
+      "fn": 10
+    },
+    "false_positives": 0,
+    "false_negatives": 10,
+    "precision": 1.0,
+    "recall": 0.7727,
+    "f1_score": 0.8718
+  },
+  "by_category": {
+    "BOLT": {
+      "evaluable_gt_count": 6,
+      "decided_count": 4,
+      "uncertain_or_other_count": 2,
+      "coverage": 0.6667,
+      "confusion_matrix": {
+        "tp": 3,
+        "fp": 0,
+        "tn": 1,
+        "fn": 0
+      },
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "NUT": {
+      "evaluable_gt_count": 24,
+      "decided_count": 24,
+      "uncertain_or_other_count": 0,
+      "coverage": 1.0,
+      "confusion_matrix": {
+        "tp": 23,
+        "fp": 0,
+        "tn": 1,
+        "fn": 0
+      },
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "PLATE": {
+      "evaluable_gt_count": 6,
+      "decided_count": 6,
+      "uncertain_or_other_count": 0,
+      "coverage": 1.0,
+      "confusion_matrix": {
+        "tp": 6,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0
+      },
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "WASHER": {
+      "evaluable_gt_count": 20,
+      "decided_count": 13,
+      "uncertain_or_other_count": 7,
+      "coverage": 0.65,
+      "confusion_matrix": {
+        "tp": 2,
+        "fp": 0,
+        "tn": 1,
+        "fn": 10
+      },
+      "false_positives": 0,
+      "false_negatives": 10,
+      "precision": 1.0,
+      "recall": 0.1667,
+      "f1_score": 0.2857
+    }
+  },
+  "by_sample": [
+    {
+      "case_name": "TestCase1",
+      "real_image": "BG_00.png",
+      "metrics": {
+        "evaluable_gt_count": 12,
+        "decided_count": 10,
+        "uncertain_or_other_count": 2,
+        "coverage": 0.8333,
+        "confusion_matrix": {
+          "tp": 8,
+          "fp": 0,
+          "tn": 0,
+          "fn": 2
+        },
+        "false_positives": 0,
+        "false_negatives": 2,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1_score": 0.8889
+      },
+      "mismatches": [
+        {
+          "stencil_value": 6,
+          "name": "large_washer_5",
+          "category": "WASHER",
+          "ground_truth": "PRESENT",
+          "predicted": "ABSENT",
+          "heuristic_score": 0.2788,
+          "reason": "WASHER heuristic score 0.279 <= 0.34."
+        },
+        {
+          "stencil_value": 7,
+          "name": "large_washer_4",
+          "category": "WASHER",
+          "ground_truth": "PRESENT",
+          "predicted": "UNCERTAIN",
+          "heuristic_score": 0.3815,
+          "reason": "WASHER heuristic score 0.382 in uncertain band (0.34, 0.52)."
+        },
+        {
+          "stencil_value": 8,
+          "name": "large_washer_3",
+          "category": "WASHER",
+          "ground_truth": "PRESENT",
+          "predicted": "UNCERTAIN",
+          "heuristic_score": 0.4786,
+          "reason": "WASHER heuristic score 0.479 in uncertain band (0.34, 0.52)."
+        },
+        {
+          "stencil_value": 9,
+          "name": "large_washer_2",
+          "category": "WASHER",
+          "ground_truth": "PRESENT",
+          "predicted": "ABSENT",
+          "heuristic_score": 0.3331,
+          "reason": "WASHER heuristic score 0.333 <= 0.34."
+        }
+      ]
+    },
+    {
+      "case_name": "TestCase1",
+      "real_image": "BG_00_TestImage.png",
+      "metrics": {
+        "evaluable_gt_count": 12,
+        "decided_count": 11,
+        "uncertain_or_other_count": 1,
+        "coverage": 0.9167,
+        "confusion_matrix": {
+          "tp": 6,
+          "fp": 0,
+          "tn": 2,
+          "fn": 3
+        },
+        "false_positives": 0,
+        "false_negatives": 3,
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1_score": 0.8
+      },
+      "mismatches": [
+        {
+          "stencil_value": 6,
+          "name": "large_washer_5",
+          "category": "WASHER",
+          "ground_truth": "PRESENT",
+          "predicted": "ABSENT",
+          "heuristic_score": 0.2613,
+          "reason": "WASHER heuristic score 0.261 <= 0.34."
+        },
+        {
+          "stencil_value": 7,
+          "name": "large_washer_4",
+          "category": "WASHER",
+          "ground_truth": "PRESENT",
+          "predicted": "UNCERTAIN",
+          "heuristic_score": 0.3912,
+          "reason": "WASHER heuristic score 0.391 in uncertain band (0.34, 0.52)."
+        },
+        {
+          "stencil_value": 8,
+          "name": "large_washer_3",
+          "category": "WASHER",
+          "ground_truth": "PRESENT",
+          "predicted": "ABSENT",
+          "heuristic_score": 0.2816,
+          "reason": "WASHER heuristic score 0.282 <= 0.34."
+        },
+        {
+          "stencil_value": 9,
+          "name": "large_washer_2",
+          "category": "WASHER",
+          "ground_truth": "PRESENT",
+          "predicted": "ABSENT",
+          "heuristic_score": 0.3015,
+          "reason": "WASHER heuristic score 0.301 <= 0.34."
+        }
+      ]
+    },
+    {
+      "case_name": "TestCase1",
+      "real_image": "BG_00_TestImage2.png",
+      "metrics": {
+        "evaluable_gt_count": 12,
+        "decided_count": 9,
+        "uncertain_or_other_count": 3,
+        "coverage": 0.75,
+        "confusion_matrix": {
+          "tp": 7,
+          "fp": 0,
+          "tn": 0,
+          "fn": 2
+        },
+        "false_positives": 0,
+        "false_negatives": 2,
+        "precision": 1.0,
+        "recall": 0.7778,
+        "f1_score": 0.875
+      },
+      "mismatches": [
+        {
+          "stencil_value": 6,
+          "name": "large_washer_5",
+          "category": "WASHER",
+          "ground_truth": "PRESENT",
+          "predicted": "ABSENT",
+          "heuristic_score": 0.2786,
+          "reason": "WASHER heuristic score 0.279 <= 0.34."
+        },
+        {
+          "stencil_value": 7,
+          "name": "large_washer_4",
+          "category": "WASHER",
+          "ground_truth": "PRESENT",
+          "predicted": "UNCERTAIN",
+          "heuristic_score": 0.4159,
+          "reason": "WASHER heuristic score 0.416 in uncertain band (0.34, 0.52)."
+        },
+        {
+          "stencil_value": 8,
+          "name": "large_washer_3",
+          "category": "WASHER",
+          "ground_truth": "PRESENT",
+          "predicted": "UNCERTAIN",
+          "heuristic_score": 0.4957,
+          "reason": "WASHER heuristic score 0.496 in uncertain band (0.34, 0.52)."
+        },
+        {
+          "stencil_value": 9,
+          "name": "large_washer_2",
+          "category": "WASHER",
+          "ground_truth": "PRESENT",
+          "predicted": "UNCERTAIN",
+          "heuristic_score": 0.3451,
+          "reason": "WASHER heuristic score 0.345 in uncertain band (0.34, 0.52)."
+        },
+        {
+          "stencil_value": 10,
+          "name": "large_washer_1",
+          "category": "WASHER",
+          "ground_truth": "PRESENT",
+          "predicted": "ABSENT",
+          "heuristic_score": 0.3264,
+          "reason": "WASHER heuristic score 0.326 <= 0.34."
+        }
+      ]
+    },
+    {
+      "case_name": "TestCase1",
+      "real_image": "BG_00_TestImage3.png",
+      "metrics": {
+        "evaluable_gt_count": 12,
+        "decided_count": 11,
+        "uncertain_or_other_count": 1,
+        "coverage": 0.9167,
+        "confusion_matrix": {
+          "tp": 8,
+          "fp": 0,
+          "tn": 0,
+          "fn": 3
+        },
+        "false_positives": 0,
+        "false_negatives": 3,
+        "precision": 1.0,
+        "recall": 0.7273,
+        "f1_score": 0.8421
+      },
+      "mismatches": [
+        {
+          "stencil_value": 6,
+          "name": "large_washer_5",
+          "category": "WASHER",
+          "ground_truth": "PRESENT",
+          "predicted": "ABSENT",
+          "heuristic_score": 0.2436,
+          "reason": "WASHER heuristic score 0.244 <= 0.34."
+        },
+        {
+          "stencil_value": 7,
+          "name": "large_washer_4",
+          "category": "WASHER",
+          "ground_truth": "PRESENT",
+          "predicted": "UNCERTAIN",
+          "heuristic_score": 0.3974,
+          "reason": "WASHER heuristic score 0.397 in uncertain band (0.34, 0.52)."
+        },
+        {
+          "stencil_value": 8,
+          "name": "large_washer_3",
+          "category": "WASHER",
+          "ground_truth": "PRESENT",
+          "predicted": "ABSENT",
+          "heuristic_score": 0.2633,
+          "reason": "WASHER heuristic score 0.263 <= 0.34."
+        },
+        {
+          "stencil_value": 9,
+          "name": "large_washer_2",
+          "category": "WASHER",
+          "ground_truth": "PRESENT",
+          "predicted": "ABSENT",
+          "heuristic_score": 0.3049,
+          "reason": "WASHER heuristic score 0.305 <= 0.34."
+        }
+      ]
+    },
+    {
+      "case_name": "TestCase2",
+      "real_image": "BG_00.png",
+      "metrics": {
+        "evaluable_gt_count": 8,
+        "decided_count": 6,
+        "uncertain_or_other_count": 2,
+        "coverage": 0.75,
+        "confusion_matrix": {
+          "tp": 5,
+          "fp": 0,
+          "tn": 1,
+          "fn": 0
+        },
+        "false_positives": 0,
+        "false_negatives": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "mismatches": [
+        {
+          "stencil_value": 28,
+          "name": "Bolts_M8_4",
+          "category": "BOLT",
+          "ground_truth": "PRESENT",
+          "predicted": "UNCERTAIN",
+          "heuristic_score": 0.5061,
+          "reason": "BOLT heuristic score 0.506 in uncertain band (0.34, 0.52)."
+        },
+        {
+          "stencil_value": 30,
+          "name": "Bolts_M8_2",
+          "category": "BOLT",
+          "ground_truth": "ABSENT",
+          "predicted": "UNCERTAIN",
+          "heuristic_score": 0.512,
+          "reason": "BOLT heuristic score 0.512 in uncertain band (0.34, 0.52)."
+        }
+      ]
+    }
+  ]
+}

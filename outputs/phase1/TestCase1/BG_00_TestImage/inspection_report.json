@@ -1,0 +1,1022 @@
+{
+  "case_name": "TestCase1",
+  "real_image": "BG_00_TestImage.png",
+  "cad_image": "FG_00.png",
+  "mask_image": "Mask_00_00.bmp",
+  "stencil_channel": {
+    "index": 2,
+    "label": "R"
+  },
+  "config": {
+    "min_visible_area_px": 150,
+    "roi_padding_px": 40,
+    "roi_padding_ratio": 0.25,
+    "present_threshold": 0.5,
+    "absent_threshold": 0.3
+  },
+  "alpha_handling": {
+    "cad_has_alpha": true,
+    "real_has_alpha": true,
+    "real_non_opaque_pixels": 0,
+    "real_zero_alpha_pixels": 0,
+    "real_composited": false
+  },
+  "registration": {
+    "success": true,
+    "method_used": "ecc_affine",
+    "transform_type": "affine",
+    "working_size_wh": [
+      1000,
+      750
+    ],
+    "orb_good_matches": 16,
+    "orb_inliers": 4,
+    "inlier_ratio": 0.25,
+    "ecc_correlation": 0.6415,
+    "gradient_ncc": 0.5496,
+    "edge_overlap_score": 0.6215,
+    "failure_reason": null
+  },
+  "status_counts": {
+    "UNCERTAIN": 9,
+    "PRESENT": 4,
+    "ABSENT": 10,
+    "LOW_VISIBILITY": 6,
+    "OCCLUDED_IN_CAD_VIEW": 3
+  },
+  "components": [
+    {
+      "stencil_value": 1,
+      "name": "side_cover",
+      "node_id": 0,
+      "pixel_area": 4333,
+      "status": "UNCERTAIN",
+      "presence_score": 0.305,
+      "cad_bbox_xywh": [
+        1254,
+        192,
+        1821,
+        1929
+      ],
+      "projected_bbox_xywh": [
+        1237,
+        184,
+        1861,
+        1938
+      ],
+      "cues": {
+        "gradient_ncc": -0.2359,
+        "edge_recall": 0.4797,
+        "real_edge_density": 0.1128,
+        "cad_edge_density": 0.5161,
+        "local_contrast_ratio": 0.9767,
+        "template_similarity": 0.1114,
+        "gradient_ssim": -0.1939,
+        "best_parallax_shift_xy": [
+          5,
+          2
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.305 in uncertain band (0.30, 0.50)."
+    },
+    {
+      "stencil_value": 2,
+      "name": "box",
+      "node_id": 0,
+      "pixel_area": 2672169,
+      "status": "PRESENT",
+      "presence_score": 0.5661,
+      "cad_bbox_xywh": [
+        1254,
+        193,
+        1821,
+        1928
+      ],
+      "projected_bbox_xywh": [
+        1237,
+        185,
+        1861,
+        1937
+      ],
+      "cues": {
+        "gradient_ncc": 0.2914,
+        "edge_recall": 0.4279,
+        "real_edge_density": 0.0097,
+        "cad_edge_density": 0.0043,
+        "local_contrast_ratio": 0.4386,
+        "template_similarity": 0.1115,
+        "gradient_ssim": 0.4213,
+        "best_parallax_shift_xy": [
+          5,
+          2
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.566 >= 0.50."
+    },
+    {
+      "stencil_value": 3,
+      "name": "slanted_plate",
+      "node_id": 0,
+      "pixel_area": 358,
+      "status": "ABSENT",
+      "presence_score": 0.2473,
+      "cad_bbox_xywh": [
+        1404,
+        918,
+        1379,
+        1139
+      ],
+      "projected_bbox_xywh": [
+        1384,
+        930,
+        1421,
+        1136
+      ],
+      "cues": {
+        "gradient_ncc": -0.0341,
+        "edge_recall": 0.0745,
+        "real_edge_density": 0.0488,
+        "cad_edge_density": 0.2547,
+        "local_contrast_ratio": 1.0697,
+        "template_similarity": 0.1909,
+        "gradient_ssim": 0.0178,
+        "best_parallax_shift_xy": [
+          -4,
+          12
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.247 <= 0.30."
+    },
+    {
+      "stencil_value": 4,
+      "name": "small_washer_2",
+      "node_id": 0,
+      "pixel_area": 700,
+      "status": "ABSENT",
+      "presence_score": 0.1402,
+      "cad_bbox_xywh": [
+        1405,
+        878,
+        1531,
+        1180
+      ],
+      "projected_bbox_xywh": [
+        1395,
+        864,
+        1564,
+        1191
+      ],
+      "cues": {
+        "gradient_ncc": -0.0518,
+        "edge_recall": 0.0047,
+        "real_edge_density": 0.0056,
+        "cad_edge_density": 0.299,
+        "local_contrast_ratio": 0.9233,
+        "template_similarity": 0.1597,
+        "gradient_ssim": 0.0302,
+        "best_parallax_shift_xy": [
+          6,
+          0
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.140 <= 0.30."
+    },
+    {
+      "stencil_value": 5,
+      "name": "small_washer_1",
+      "node_id": 0,
+      "pixel_area": 531,
+      "status": "ABSENT",
+      "presence_score": 0.1553,
+      "cad_bbox_xywh": [
+        1517,
+        633,
+        1266,
+        1424
+      ],
+      "projected_bbox_xywh": [
+        1521,
+        622,
+        1294,
+        1433
+      ],
+      "cues": {
+        "gradient_ncc": -0.1692,
+        "edge_recall": 0.0656,
+        "real_edge_density": 0.0167,
+        "cad_edge_density": 0.2263,
+        "local_contrast_ratio": 1.0104,
+        "template_similarity": 0.2888,
+        "gradient_ssim": -0.0418,
+        "best_parallax_shift_xy": [
+          6,
+          1
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.155 <= 0.30."
+    },
+    {
+      "stencil_value": 6,
+      "name": "large_washer_5",
+      "node_id": 0,
+      "pixel_area": 14443,
+      "status": "UNCERTAIN",
+      "presence_score": 0.4243,
+      "cad_bbox_xywh": [
+        1405,
+        879,
+        1530,
+        1177
+      ],
+      "projected_bbox_xywh": [
+        1395,
+        865,
+        1564,
+        1188
+      ],
+      "cues": {
+        "gradient_ncc": -0.024,
+        "edge_recall": 0.0508,
+        "real_edge_density": 0.039,
+        "cad_edge_density": 0.0481,
+        "local_contrast_ratio": 1.4933,
+        "template_similarity": 0.1607,
+        "gradient_ssim": 0.108,
+        "best_parallax_shift_xy": [
+          6,
+          0
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.424 in uncertain band (0.30, 0.50)."
+    },
+    {
+      "stencil_value": 7,
+      "name": "large_washer_4",
+      "node_id": 0,
+      "pixel_area": 25535,
+      "status": "UNCERTAIN",
+      "presence_score": 0.3454,
+      "cad_bbox_xywh": [
+        1243,
+        888,
+        1621,
+        1155
+      ],
+      "projected_bbox_xywh": [
+        1233,
+        891,
+        1659,
+        1138
+      ],
+      "cues": {
+        "gradient_ncc": -0.0761,
+        "edge_recall": 0.098,
+        "real_edge_density": 0.0333,
+        "cad_edge_density": 0.027,
+        "local_contrast_ratio": 0.9021,
+        "template_similarity": 0.0833,
+        "gradient_ssim": 0.0431,
+        "best_parallax_shift_xy": [
+          11,
+          0
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.345 in uncertain band (0.30, 0.50)."
+    },
+    {
+      "stencil_value": 8,
+      "name": "large_washer_3",
+      "node_id": 0,
+      "pixel_area": 12775,
+      "status": "UNCERTAIN",
+      "presence_score": 0.4068,
+      "cad_bbox_xywh": [
+        1262,
+        879,
+        1673,
+        1213
+      ],
+      "projected_bbox_xywh": [
+        1252,
+        864,
+        1712,
+        1224
+      ],
+      "cues": {
+        "gradient_ncc": 0.0207,
+        "edge_recall": 0.1779,
+        "real_edge_density": 0.0354,
+        "cad_edge_density": 0.041,
+        "local_contrast_ratio": 0.719,
+        "template_similarity": 0.0719,
+        "gradient_ssim": 0.1708,
+        "best_parallax_shift_xy": [
+          11,
+          -1
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.407 in uncertain band (0.30, 0.50)."
+    },
+    {
+      "stencil_value": 9,
+      "name": "large_washer_2",
+      "node_id": 0,
+      "pixel_area": 17200,
+      "status": "UNCERTAIN",
+      "presence_score": 0.3566,
+      "cad_bbox_xywh": [
+        1554,
+        633,
+        1095,
+        1420
+      ],
+      "projected_bbox_xywh": [
+        1560,
+        622,
+        1102,
+        1430
+      ],
+      "cues": {
+        "gradient_ncc": -0.0459,
+        "edge_recall": 0.1015,
+        "real_edge_density": 0.0449,
+        "cad_edge_density": 0.0342,
+        "local_contrast_ratio": 0.8583,
+        "template_similarity": 0.3016,
+        "gradient_ssim": 0.0553,
+        "best_parallax_shift_xy": [
+          6,
+          1
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.357 in uncertain band (0.30, 0.50)."
+    },
+    {
+      "stencil_value": 10,
+      "name": "large_washer_1",
+      "node_id": 0,
+      "pixel_area": 23418,
+      "status": "ABSENT",
+      "presence_score": 0.1886,
+      "cad_bbox_xywh": [
+        2658,
+        879,
+        277,
+        255
+      ],
+      "projected_bbox_xywh": [
+        2682,
+        856,
+        283,
+        255
+      ],
+      "cues": {
+        "gradient_ncc": 0.0664,
+        "edge_recall": 0.0,
+        "real_edge_density": 0.0,
+        "cad_edge_density": 0.0236,
+        "local_contrast_ratio": 0.7247,
+        "template_similarity": 0.0226,
+        "gradient_ssim": 0.2139,
+        "best_parallax_shift_xy": [
+          12,
+          -9
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.189 <= 0.30."
+    },
+    {
+      "stencil_value": 11,
+      "name": "M10_nuts_5",
+      "node_id": 0,
+      "pixel_area": 291,
+      "status": "ABSENT",
+      "presence_score": 0.1981,
+      "cad_bbox_xywh": [
+        1450,
+        961,
+        1387,
+        1096
+      ],
+      "projected_bbox_xywh": [
+        1429,
+        973,
+        1419,
+        1093
+      ],
+      "cues": {
+        "gradient_ncc": 0.005,
+        "edge_recall": 0.0682,
+        "real_edge_density": 0.0134,
+        "cad_edge_density": 0.443,
+        "local_contrast_ratio": 0.9831,
+        "template_similarity": 0.1972,
+        "gradient_ssim": 0.0795,
+        "best_parallax_shift_xy": [
+          -6,
+          12
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.198 <= 0.30."
+    },
+    {
+      "stencil_value": 12,
+      "name": "M10_nuts_4",
+      "node_id": 0,
+      "pixel_area": 211,
+      "status": "ABSENT",
+      "presence_score": 0.2063,
+      "cad_bbox_xywh": [
+        2079,
+        633,
+        674,
+        1409
+      ],
+      "projected_bbox_xywh": [
+        2086,
+        623,
+        694,
+        1407
+      ],
+      "cues": {
+        "gradient_ncc": -0.2278,
+        "edge_recall": 0.1605,
+        "real_edge_density": 0.0694,
+        "cad_edge_density": 0.375,
+        "local_contrast_ratio": 0.9207,
+        "template_similarity": 0.3363,
+        "gradient_ssim": -0.1247,
+        "best_parallax_shift_xy": [
+          1,
+          2
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.206 <= 0.30."
+    },
+    {
+      "stencil_value": 13,
+      "name": "M10_nuts_3",
+      "node_id": 0,
+      "pixel_area": 199,
+      "status": "ABSENT",
+      "presence_score": 0.2666,
+      "cad_bbox_xywh": [
+        1243,
+        890,
+        1674,
+        1098
+      ],
+      "projected_bbox_xywh": [
+        1233,
+        893,
+        1713,
+        1080
+      ],
+      "cues": {
+        "gradient_ncc": -0.035,
+        "edge_recall": 0.2043,
+        "real_edge_density": 0.0441,
+        "cad_edge_density": 0.4559,
+        "local_contrast_ratio": 1.3164,
+        "template_similarity": 0.0887,
+        "gradient_ssim": 0.0209,
+        "best_parallax_shift_xy": [
+          11,
+          0
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.267 <= 0.30."
+    },
+    {
+      "stencil_value": 14,
+      "name": "M10_nuts_2",
+      "node_id": 0,
+      "pixel_area": 72,
+      "status": "LOW_VISIBILITY",
+      "presence_score": null,
+      "cad_bbox_xywh": [
+        1261,
+        888,
+        445,
+        1204
+      ],
+      "projected_bbox_xywh": [
+        1240,
+        891,
+        470,
+        1198
+      ],
+      "cues": null,
+      "reason": "CAD mask area (72 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 15,
+      "name": "M10_nuts_1",
+      "node_id": 0,
+      "pixel_area": 105,
+      "status": "LOW_VISIBILITY",
+      "presence_score": null,
+      "cad_bbox_xywh": [
+        2589,
+        1883,
+        173,
+        143
+      ],
+      "projected_bbox_xywh": [
+        2611,
+        1869,
+        177,
+        143
+      ],
+      "cues": null,
+      "reason": "CAD mask area (105 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 16,
+      "name": "M8_nuts_3",
+      "node_id": 0,
+      "pixel_area": 6916,
+      "status": "UNCERTAIN",
+      "presence_score": 0.4134,
+      "cad_bbox_xywh": [
+        1450,
+        634,
+        1198,
+        1421
+      ],
+      "projected_bbox_xywh": [
+        1441,
+        623,
+        1219,
+        1430
+      ],
+      "cues": {
+        "gradient_ncc": -0.0778,
+        "edge_recall": 0.129,
+        "real_edge_density": 0.0455,
+        "cad_edge_density": 0.0583,
+        "local_contrast_ratio": 1.4931,
+        "template_similarity": 0.2932,
+        "gradient_ssim": 0.056,
+        "best_parallax_shift_xy": [
+          5,
+          1
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.413 in uncertain band (0.30, 0.50)."
+    },
+    {
+      "stencil_value": 17,
+      "name": "M8_nuts_6",
+      "node_id": 0,
+      "pixel_area": 267,
+      "status": "ABSENT",
+      "presence_score": 0.2394,
+      "cad_bbox_xywh": [
+        2494,
+        659,
+        423,
+        1383
+      ],
+      "projected_bbox_xywh": [
+        2503,
+        649,
+        437,
+        1380
+      ],
+      "cues": {
+        "gradient_ncc": 0.0174,
+        "edge_recall": 0.0978,
+        "real_edge_density": 0.0185,
+        "cad_edge_density": 0.3407,
+        "local_contrast_ratio": 1.212,
+        "template_similarity": 0.3044,
+        "gradient_ssim": 0.052,
+        "best_parallax_shift_xy": [
+          5,
+          1
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.239 <= 0.30."
+    },
+    {
+      "stencil_value": 18,
+      "name": "M8_nuts_5",
+      "node_id": 0,
+      "pixel_area": 114,
+      "status": "LOW_VISIBILITY",
+      "presence_score": null,
+      "cad_bbox_xywh": [
+        2143,
+        1104,
+        725,
+        914
+      ],
+      "projected_bbox_xywh": [
+        2151,
+        1089,
+        734,
+        916
+      ],
+      "cues": null,
+      "reason": "CAD mask area (114 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 19,
+      "name": "M8_nuts_4",
+      "node_id": 0,
+      "pixel_area": 84,
+      "status": "LOW_VISIBILITY",
+      "presence_score": null,
+      "cad_bbox_xywh": [
+        2080,
+        1470,
+        180,
+        158
+      ],
+      "projected_bbox_xywh": [
+        2086,
+        1462,
+        184,
+        159
+      ],
+      "cues": null,
+      "reason": "CAD mask area (84 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 20,
+      "name": "M8_nuts_1",
+      "node_id": 0,
+      "pixel_area": 394,
+      "status": "ABSENT",
+      "presence_score": 0.1837,
+      "cad_bbox_xywh": [
+        1244,
+        659,
+        1672,
+        1432
+      ],
+      "projected_bbox_xywh": [
+        1229,
+        649,
+        1711,
+        1440
+      ],
+      "cues": {
+        "gradient_ncc": -0.086,
+        "edge_recall": 0.1389,
+        "real_edge_density": 0.02,
+        "cad_edge_density": 0.3591,
+        "local_contrast_ratio": 1.0405,
+        "template_similarity": 0.1773,
+        "gradient_ssim": 0.017,
+        "best_parallax_shift_xy": [
+          6,
+          1
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.184 <= 0.30."
+    },
+    {
+      "stencil_value": 21,
+      "name": "M8_nuts_2",
+      "node_id": 0,
+      "pixel_area": 109,
+      "status": "LOW_VISIBILITY",
+      "presence_score": null,
+      "cad_bbox_xywh": [
+        1261,
+        889,
+        451,
+        1164
+      ],
+      "projected_bbox_xywh": [
+        1240,
+        892,
+        475,
+        1158
+      ],
+      "cues": null,
+      "reason": "CAD mask area (109 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 22,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "node_id": 0,
+      "pixel_area": 20258,
+      "status": "UNCERTAIN",
+      "presence_score": 0.478,
+      "cad_bbox_xywh": [
+        2589,
+        1883,
+        173,
+        159
+      ],
+      "projected_bbox_xywh": [
+        2599,
+        1862,
+        177,
+        159
+      ],
+      "cues": {
+        "gradient_ncc": 0.0019,
+        "edge_recall": 0.3568,
+        "real_edge_density": 0.0707,
+        "cad_edge_density": 0.0282,
+        "local_contrast_ratio": 1.1852,
+        "template_similarity": 0.0188,
+        "gradient_ssim": 0.0866,
+        "best_parallax_shift_xy": [
+          -12,
+          -7
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.478 in uncertain band (0.30, 0.50)."
+    },
+    {
+      "stencil_value": 23,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "node_id": 0,
+      "pixel_area": 24811,
+      "status": "UNCERTAIN",
+      "presence_score": 0.4721,
+      "cad_bbox_xywh": [
+        2080,
+        1471,
+        180,
+        182
+      ],
+      "projected_bbox_xywh": [
+        2094,
+        1459,
+        184,
+        182
+      ],
+      "cues": {
+        "gradient_ncc": 0.0281,
+        "edge_recall": 0.2629,
+        "real_edge_density": 0.0643,
+        "cad_edge_density": 0.0512,
+        "local_contrast_ratio": 1.2254,
+        "template_similarity": 0.0275,
+        "gradient_ssim": 0.1023,
+        "best_parallax_shift_xy": [
+          8,
+          -4
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.472 in uncertain band (0.30, 0.50)."
+    },
+    {
+      "stencil_value": 24,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "node_id": 0,
+      "pixel_area": 30763,
+      "status": "ABSENT",
+      "presence_score": 0.1156,
+      "cad_bbox_xywh": [
+        2494,
+        660,
+        422,
+        464
+      ],
+      "projected_bbox_xywh": [
+        2499,
+        650,
+        436,
+        461
+      ],
+      "cues": {
+        "gradient_ncc": 0.0125,
+        "edge_recall": 0.0074,
+        "real_edge_density": 0.0005,
+        "cad_edge_density": 0.0301,
+        "local_contrast_ratio": 0.0918,
+        "template_similarity": 0.4192,
+        "gradient_ssim": 0.2608,
+        "best_parallax_shift_xy": [
+          1,
+          1
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.116 <= 0.30."
+    },
+    {
+      "stencil_value": 25,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "node_id": 0,
+      "pixel_area": 31493,
+      "status": "PRESENT",
+      "presence_score": 0.5239,
+      "cad_bbox_xywh": [
+        1450,
+        962,
+        191,
+        213
+      ],
+      "projected_bbox_xywh": [
+        1424,
+        971,
+        194,
+        213
+      ],
+      "cues": {
+        "gradient_ncc": 0.041,
+        "edge_recall": 0.327,
+        "real_edge_density": 0.0561,
+        "cad_edge_density": 0.0313,
+        "local_contrast_ratio": 1.6333,
+        "template_similarity": 0.0418,
+        "gradient_ssim": 0.1222,
+        "best_parallax_shift_xy": [
+          -12,
+          9
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.524 >= 0.50."
+    },
+    {
+      "stencil_value": 26,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "node_id": 0,
+      "pixel_area": 20102,
+      "status": "UNCERTAIN",
+      "presence_score": 0.4869,
+      "cad_bbox_xywh": [
+        1555,
+        1931,
+        157,
+        160
+      ],
+      "projected_bbox_xywh": [
+        1558,
+        1920,
+        160,
+        160
+      ],
+      "cues": {
+        "gradient_ncc": 0.0467,
+        "edge_recall": 0.3821,
+        "real_edge_density": 0.0524,
+        "cad_edge_density": 0.0336,
+        "local_contrast_ratio": 0.9421,
+        "template_similarity": 0.0322,
+        "gradient_ssim": 0.1398,
+        "best_parallax_shift_xy": [
+          3,
+          -8
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.487 in uncertain band (0.30, 0.50)."
+    },
+    {
+      "stencil_value": 27,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "node_id": 0,
+      "pixel_area": 3107,
+      "status": "PRESENT",
+      "presence_score": 0.7307,
+      "cad_bbox_xywh": [
+        1244,
+        889,
+        36,
+        131
+      ],
+      "projected_bbox_xywh": [
+        1214,
+        903,
+        38,
+        131
+      ],
+      "cues": {
+        "gradient_ncc": 0.2407,
+        "edge_recall": 0.7561,
+        "real_edge_density": 0.1333,
+        "cad_edge_density": 0.0774,
+        "local_contrast_ratio": 1.2793,
+        "template_similarity": 0.2156,
+        "gradient_ssim": 0.374,
+        "best_parallax_shift_xy": [
+          -9,
+          11
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.731 >= 0.50."
+    },
+    {
+      "stencil_value": 28,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "node_id": 0,
+      "pixel_area": 18,
+      "status": "LOW_VISIBILITY",
+      "presence_score": null,
+      "cad_bbox_xywh": [
+        2575,
+        659,
+        16,
+        63
+      ],
+      "projected_bbox_xywh": [
+        2581,
+        648,
+        16,
+        63
+      ],
+      "cues": null,
+      "reason": "CAD mask area (18 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 29,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "node_id": 0,
+      "pixel_area": 0,
+      "status": "OCCLUDED_IN_CAD_VIEW",
+      "presence_score": null,
+      "cad_bbox_xywh": null,
+      "projected_bbox_xywh": null,
+      "cues": null,
+      "reason": "Zero pixels in CAD segmentation mask."
+    },
+    {
+      "stencil_value": 30,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "node_id": 0,
+      "pixel_area": 0,
+      "status": "OCCLUDED_IN_CAD_VIEW",
+      "presence_score": null,
+      "cad_bbox_xywh": null,
+      "projected_bbox_xywh": null,
+      "cues": null,
+      "reason": "Zero pixels in CAD segmentation mask."
+    },
+    {
+      "stencil_value": 31,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "node_id": 0,
+      "pixel_area": 0,
+      "status": "OCCLUDED_IN_CAD_VIEW",
+      "presence_score": null,
+      "cad_bbox_xywh": null,
+      "projected_bbox_xywh": null,
+      "cues": null,
+      "reason": "Zero pixels in CAD segmentation mask."
+    },
+    {
+      "stencil_value": 32,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "node_id": 0,
+      "pixel_area": 5565,
+      "status": "PRESENT",
+      "presence_score": 0.7753,
+      "cad_bbox_xywh": [
+        2494,
+        660,
+        97,
+        64
+      ],
+      "projected_bbox_xywh": [
+        2499,
+        659,
+        99,
+        65
+      ],
+      "cues": {
+        "gradient_ncc": 0.4479,
+        "edge_recall": 0.5735,
+        "real_edge_density": 0.1002,
+        "cad_edge_density": 0.1307,
+        "local_contrast_ratio": 1.1426,
+        "template_similarity": 0.4593,
+        "gradient_ssim": 0.4802,
+        "best_parallax_shift_xy": [
+          1,
+          10
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Multi-cue score 0.775 >= 0.50."
+    }
+  ]
+}

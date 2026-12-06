@@ -1,0 +1,1128 @@
+{
+  "case_name": "TestCase1",
+  "real_image": "BG_00_TestImage.png",
+  "registration": {
+    "success": true,
+    "method_used": "ecc_affine",
+    "transform_type": "affine",
+    "working_size_wh": [
+      1000,
+      750
+    ],
+    "orb_good_matches": 16,
+    "orb_inliers": 4,
+    "inlier_ratio": 0.25,
+    "ecc_correlation": 0.6415,
+    "gradient_ncc": 0.5496,
+    "edge_overlap_score": 0.6215,
+    "failure_reason": null
+  },
+  "evaluation": {
+    "evaluable_gt_count": 12,
+    "gt_present_count": 10,
+    "gt_absent_count": 2,
+    "decided_count": 12,
+    "uncertain_or_other_count": 0,
+    "coverage": 1.0,
+    "confusion_matrix": {
+      "tp": 7,
+      "fp": 0,
+      "tn": 2,
+      "fn": 3
+    },
+    "false_positives": 0,
+    "false_negatives": 3,
+    "precision": 1.0,
+    "recall": 0.7,
+    "f1_score": 0.8235,
+    "selective_precision": 1.0,
+    "selective_recall": 0.7,
+    "selective_f1": 0.8235,
+    "all_gt_recall": 0.7,
+    "all_gt_accuracy": 0.75
+  },
+  "mismatches": [
+    {
+      "stencil_value": 6,
+      "name": "large_washer_5",
+      "category": "WASHER",
+      "ground_truth": "PRESENT",
+      "predicted": "ABSENT",
+      "heuristic_score": 0.2415,
+      "reason": "Washer annular score 0.241 <= 0.32 (outer_cont=0.15, radial_ratio=1.00)."
+    },
+    {
+      "stencil_value": 8,
+      "name": "large_washer_3",
+      "category": "WASHER",
+      "ground_truth": "PRESENT",
+      "predicted": "ABSENT",
+      "heuristic_score": 0.1989,
+      "reason": "Washer annular score 0.199 <= 0.32 (outer_cont=0.09, radial_ratio=1.10)."
+    },
+    {
+      "stencil_value": 9,
+      "name": "large_washer_2",
+      "category": "WASHER",
+      "ground_truth": "PRESENT",
+      "predicted": "ABSENT",
+      "heuristic_score": 0.2779,
+      "reason": "Washer annular score 0.278 <= 0.32 (outer_cont=0.13, radial_ratio=1.36)."
+    }
+  ],
+  "components": [
+    {
+      "stencil_value": 1,
+      "name": "side_cover",
+      "node_id": 0,
+      "category": "PLATE",
+      "pixel_area": 4333,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.15,
+      "cad_bbox_xywh": [
+        1254,
+        192,
+        1821,
+        1929
+      ],
+      "projected_bbox_xywh": [
+        2051,
+        449,
+        3,
+        181
+      ],
+      "evidence": null,
+      "reason": "Primary connected fragment (185 px) too small for reliable inspection."
+    },
+    {
+      "stencil_value": 2,
+      "name": "box",
+      "node_id": 0,
+      "category": "PLATE",
+      "pixel_area": 2672169,
+      "status": "PRESENT",
+      "heuristic_score": 0.5661,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        1254,
+        193,
+        1821,
+        1928
+      ],
+      "projected_bbox_xywh": [
+        1237,
+        185,
+        1861,
+        1937
+      ],
+      "evidence": {
+        "category": "PLATE",
+        "primary_fragment_area_px": 2728559,
+        "primary_bbox_xywh": [
+          1237,
+          185,
+          1861,
+          1937
+        ],
+        "gradient_ncc": 0.2914,
+        "edge_recall": 0.4279,
+        "gradient_ssim": 0.4213,
+        "inner_core_edge_density": 0.0007,
+        "outer_rim_edge_density": 0.0132,
+        "core_to_rim_ratio": 0.056,
+        "center_laplacian_energy": 3.9775,
+        "hough_circle_found": false,
+        "hex_contour_score": 0.0,
+        "ring_contrast_score": 0.4386,
+        "empty_hole_likely": false,
+        "best_parallax_shift_xy": [
+          5,
+          2
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "PLATE heuristic score 0.566 >= 0.52."
+    },
+    {
+      "stencil_value": 3,
+      "name": "slanted_plate",
+      "node_id": 0,
+      "category": "PLATE",
+      "pixel_area": 358,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.15,
+      "cad_bbox_xywh": [
+        1404,
+        918,
+        1379,
+        1139
+      ],
+      "projected_bbox_xywh": [
+        1538,
+        1176,
+        8,
+        1
+      ],
+      "evidence": null,
+      "reason": "Primary connected fragment (8 px) too small for reliable inspection."
+    },
+    {
+      "stencil_value": 4,
+      "name": "small_washer_2",
+      "node_id": 0,
+      "category": "WASHER",
+      "pixel_area": 700,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.15,
+      "cad_bbox_xywh": [
+        1405,
+        878,
+        1531,
+        1180
+      ],
+      "projected_bbox_xywh": [
+        1723,
+        2023,
+        21,
+        23
+      ],
+      "evidence": null,
+      "reason": "Washer cluster area (23 px) below minimum inspectable threshold."
+    },
+    {
+      "stencil_value": 5,
+      "name": "small_washer_1",
+      "node_id": 0,
+      "category": "WASHER",
+      "pixel_area": 531,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.15,
+      "cad_bbox_xywh": [
+        1517,
+        633,
+        1266,
+        1424
+      ],
+      "projected_bbox_xywh": [
+        2043,
+        1523,
+        2,
+        28
+      ],
+      "evidence": null,
+      "reason": "Washer cluster area (29 px) below minimum inspectable threshold."
+    },
+    {
+      "stencil_value": 6,
+      "name": "large_washer_5",
+      "node_id": 0,
+      "category": "WASHER",
+      "pixel_area": 14443,
+      "status": "ABSENT",
+      "heuristic_score": 0.2415,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        1405,
+        879,
+        1530,
+        1177
+      ],
+      "projected_bbox_xywh": [
+        1508,
+        1903,
+        239,
+        158
+      ],
+      "evidence": {
+        "cluster_area_px": 14193,
+        "cluster_bbox_xywh": [
+          1508,
+          1903,
+          239,
+          158
+        ],
+        "outer_edge_continuity": 0.1543,
+        "radial_gradient_ratio": 1.0028,
+        "annular_edge_density": 0.0447,
+        "plate_contrast_ratio": 1.3628,
+        "gradient_ncc": -0.1163,
+        "best_shift_xy": [
+          -8,
+          8
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Washer annular score 0.241 <= 0.32 (outer_cont=0.15, radial_ratio=1.00)."
+    },
+    {
+      "stencil_value": 7,
+      "name": "large_washer_4",
+      "node_id": 0,
+      "category": "WASHER",
+      "pixel_area": 25535,
+      "status": "PRESENT",
+      "heuristic_score": 0.7072,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        1243,
+        888,
+        1621,
+        1155
+      ],
+      "projected_bbox_xywh": [
+        1383,
+        927,
+        290,
+        257
+      ],
+      "evidence": {
+        "cluster_area_px": 25839,
+        "cluster_bbox_xywh": [
+          1383,
+          927,
+          290,
+          257
+        ],
+        "outer_edge_continuity": 0.5349,
+        "radial_gradient_ratio": 4.367,
+        "annular_edge_density": 0.0361,
+        "plate_contrast_ratio": 1.1381,
+        "gradient_ncc": 0.1717,
+        "best_shift_xy": [
+          -6,
+          8
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Washer annular score 0.707 >= 0.50 (outer_cont=0.53, radial_ratio=4.37)."
+    },
+    {
+      "stencil_value": 8,
+      "name": "large_washer_3",
+      "node_id": 0,
+      "category": "WASHER",
+      "pixel_area": 12775,
+      "status": "ABSENT",
+      "heuristic_score": 0.1989,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        1262,
+        879,
+        1673,
+        1213
+      ],
+      "projected_bbox_xywh": [
+        2566,
+        1845,
+        234,
+        174
+      ],
+      "evidence": {
+        "cluster_area_px": 12785,
+        "cluster_bbox_xywh": [
+          2566,
+          1845,
+          234,
+          174
+        ],
+        "outer_edge_continuity": 0.0895,
+        "radial_gradient_ratio": 1.1004,
+        "annular_edge_density": 0.0388,
+        "plate_contrast_ratio": 1.2401,
+        "gradient_ncc": -0.094,
+        "best_shift_xy": [
+          -8,
+          8
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Washer annular score 0.199 <= 0.32 (outer_cont=0.09, radial_ratio=1.10)."
+    },
+    {
+      "stencil_value": 9,
+      "name": "large_washer_2",
+      "node_id": 0,
+      "category": "WASHER",
+      "pixel_area": 17200,
+      "status": "ABSENT",
+      "heuristic_score": 0.2779,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        1554,
+        633,
+        1095,
+        1420
+      ],
+      "projected_bbox_xywh": [
+        2052,
+        1421,
+        257,
+        209
+      ],
+      "evidence": {
+        "cluster_area_px": 17419,
+        "cluster_bbox_xywh": [
+          2052,
+          1421,
+          257,
+          209
+        ],
+        "outer_edge_continuity": 0.1343,
+        "radial_gradient_ratio": 1.3637,
+        "annular_edge_density": 0.0438,
+        "plate_contrast_ratio": 1.4245,
+        "gradient_ncc": -0.0038,
+        "best_shift_xy": [
+          8,
+          -4
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Washer annular score 0.278 <= 0.32 (outer_cont=0.13, radial_ratio=1.36)."
+    },
+    {
+      "stencil_value": 10,
+      "name": "large_washer_1",
+      "node_id": 0,
+      "category": "WASHER",
+      "pixel_area": 23418,
+      "status": "ABSENT",
+      "heuristic_score": 0.0575,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        2658,
+        879,
+        277,
+        255
+      ],
+      "projected_bbox_xywh": [
+        2678,
+        857,
+        283,
+        255
+      ],
+      "evidence": {
+        "cluster_area_px": 23965,
+        "cluster_bbox_xywh": [
+          2678,
+          857,
+          283,
+          255
+        ],
+        "outer_edge_continuity": 0.0,
+        "radial_gradient_ratio": 0.2599,
+        "annular_edge_density": 0.0,
+        "plate_contrast_ratio": 0.4577,
+        "gradient_ncc": 0.0624,
+        "best_shift_xy": [
+          8,
+          -8
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Washer annular score 0.058 <= 0.32 (outer_cont=0.00, radial_ratio=0.26)."
+    },
+    {
+      "stencil_value": 11,
+      "name": "M10_nuts_5",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 291,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.15,
+      "cad_bbox_xywh": [
+        1450,
+        961,
+        1387,
+        1096
+      ],
+      "projected_bbox_xywh": [
+        1715,
+        1965,
+        1,
+        17
+      ],
+      "evidence": null,
+      "reason": "Primary connected fragment (17 px) too small for reliable inspection."
+    },
+    {
+      "stencil_value": 12,
+      "name": "M10_nuts_4",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 211,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.15,
+      "cad_bbox_xywh": [
+        2079,
+        633,
+        674,
+        1409
+      ],
+      "projected_bbox_xywh": [
+        2600,
+        623,
+        10,
+        1
+      ],
+      "evidence": null,
+      "reason": "Primary connected fragment (10 px) too small for reliable inspection."
+    },
+    {
+      "stencil_value": 13,
+      "name": "M10_nuts_3",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 199,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.15,
+      "cad_bbox_xywh": [
+        1243,
+        890,
+        1674,
+        1098
+      ],
+      "projected_bbox_xywh": [
+        1222,
+        921,
+        1,
+        27
+      ],
+      "evidence": null,
+      "reason": "Primary connected fragment (27 px) too small for reliable inspection."
+    },
+    {
+      "stencil_value": 14,
+      "name": "M10_nuts_2",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 72,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.1,
+      "cad_bbox_xywh": [
+        1261,
+        888,
+        445,
+        1204
+      ],
+      "projected_bbox_xywh": [
+        1240,
+        891,
+        470,
+        1198
+      ],
+      "evidence": null,
+      "reason": "CAD area (72 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 15,
+      "name": "M10_nuts_1",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 105,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.1,
+      "cad_bbox_xywh": [
+        2589,
+        1883,
+        173,
+        143
+      ],
+      "projected_bbox_xywh": [
+        2611,
+        1869,
+        177,
+        143
+      ],
+      "evidence": null,
+      "reason": "CAD area (105 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 16,
+      "name": "M8_nuts_3",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 6916,
+      "status": "PRESENT",
+      "heuristic_score": 0.5292,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        1450,
+        634,
+        1198,
+        1421
+      ],
+      "projected_bbox_xywh": [
+        2570,
+        634,
+        73,
+        112
+      ],
+      "evidence": {
+        "category": "NUT",
+        "primary_fragment_area_px": 6615,
+        "primary_bbox_xywh": [
+          2570,
+          634,
+          73,
+          112
+        ],
+        "gradient_ncc": 0.2964,
+        "edge_recall": 0.4107,
+        "gradient_ssim": 0.4463,
+        "inner_core_edge_density": 0.0272,
+        "outer_rim_edge_density": 0.0298,
+        "core_to_rim_ratio": 0.9145,
+        "center_laplacian_energy": 9.2191,
+        "hough_circle_found": true,
+        "hex_contour_score": 0.0,
+        "ring_contrast_score": 0.9197,
+        "empty_hole_likely": false,
+        "best_parallax_shift_xy": [
+          -12,
+          12
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "NUT heuristic score 0.529 >= 0.52."
+    },
+    {
+      "stencil_value": 17,
+      "name": "M8_nuts_6",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 267,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.15,
+      "cad_bbox_xywh": [
+        2494,
+        659,
+        423,
+        1383
+      ],
+      "projected_bbox_xywh": [
+        2885,
+        1083,
+        7,
+        6
+      ],
+      "evidence": null,
+      "reason": "Primary connected fragment (8 px) too small for reliable inspection."
+    },
+    {
+      "stencil_value": 18,
+      "name": "M8_nuts_5",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 114,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.1,
+      "cad_bbox_xywh": [
+        2143,
+        1104,
+        725,
+        914
+      ],
+      "projected_bbox_xywh": [
+        2151,
+        1089,
+        734,
+        916
+      ],
+      "evidence": null,
+      "reason": "CAD area (114 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 19,
+      "name": "M8_nuts_4",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 84,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.1,
+      "cad_bbox_xywh": [
+        2080,
+        1470,
+        180,
+        158
+      ],
+      "projected_bbox_xywh": [
+        2086,
+        1462,
+        184,
+        159
+      ],
+      "evidence": null,
+      "reason": "CAD area (84 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 20,
+      "name": "M8_nuts_1",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 394,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.15,
+      "cad_bbox_xywh": [
+        1244,
+        659,
+        1672,
+        1432
+      ],
+      "projected_bbox_xywh": [
+        2792,
+        1110,
+        24,
+        1
+      ],
+      "evidence": null,
+      "reason": "Primary connected fragment (24 px) too small for reliable inspection."
+    },
+    {
+      "stencil_value": 21,
+      "name": "M8_nuts_2",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 109,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.1,
+      "cad_bbox_xywh": [
+        1261,
+        889,
+        451,
+        1164
+      ],
+      "projected_bbox_xywh": [
+        1240,
+        892,
+        475,
+        1158
+      ],
+      "evidence": null,
+      "reason": "CAD area (109 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 22,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 20258,
+      "status": "PRESENT",
+      "heuristic_score": 0.6737,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        2589,
+        1883,
+        173,
+        159
+      ],
+      "projected_bbox_xywh": [
+        2599,
+        1862,
+        177,
+        159
+      ],
+      "evidence": {
+        "category": "NUT",
+        "primary_fragment_area_px": 20685,
+        "primary_bbox_xywh": [
+          2599,
+          1862,
+          177,
+          159
+        ],
+        "gradient_ncc": 0.0019,
+        "edge_recall": 0.3568,
+        "gradient_ssim": 0.0866,
+        "inner_core_edge_density": 0.1038,
+        "outer_rim_edge_density": 0.0539,
+        "core_to_rim_ratio": 1.9254,
+        "center_laplacian_energy": 24.8185,
+        "hough_circle_found": true,
+        "hex_contour_score": 0.0,
+        "ring_contrast_score": 1.1852,
+        "empty_hole_likely": false,
+        "best_parallax_shift_xy": [
+          -12,
+          -7
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "NUT heuristic score 0.674 >= 0.52."
+    },
+    {
+      "stencil_value": 23,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 24811,
+      "status": "PRESENT",
+      "heuristic_score": 0.673,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        2080,
+        1471,
+        180,
+        182
+      ],
+      "projected_bbox_xywh": [
+        2094,
+        1459,
+        184,
+        182
+      ],
+      "evidence": {
+        "category": "NUT",
+        "primary_fragment_area_px": 25337,
+        "primary_bbox_xywh": [
+          2094,
+          1459,
+          184,
+          182
+        ],
+        "gradient_ncc": 0.0281,
+        "edge_recall": 0.2629,
+        "gradient_ssim": 0.1023,
+        "inner_core_edge_density": 0.0987,
+        "outer_rim_edge_density": 0.048,
+        "core_to_rim_ratio": 2.0566,
+        "center_laplacian_energy": 26.8566,
+        "hough_circle_found": true,
+        "hex_contour_score": 0.0,
+        "ring_contrast_score": 1.2254,
+        "empty_hole_likely": false,
+        "best_parallax_shift_xy": [
+          8,
+          -4
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "NUT heuristic score 0.673 >= 0.52."
+    },
+    {
+      "stencil_value": 24,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 30763,
+      "status": "ABSENT",
+      "heuristic_score": 0.0572,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        2494,
+        660,
+        422,
+        464
+      ],
+      "projected_bbox_xywh": [
+        2699,
+        904,
+        223,
+        194
+      ],
+      "evidence": {
+        "category": "NUT",
+        "primary_fragment_area_px": 31312,
+        "primary_bbox_xywh": [
+          2699,
+          904,
+          223,
+          194
+        ],
+        "gradient_ncc": -0.0029,
+        "edge_recall": 0.0,
+        "gradient_ssim": 0.2639,
+        "inner_core_edge_density": 0.0012,
+        "outer_rim_edge_density": 0.0,
+        "core_to_rim_ratio": 0.1208,
+        "center_laplacian_energy": 0.292,
+        "hough_circle_found": false,
+        "hex_contour_score": 0.0,
+        "ring_contrast_score": 0.2263,
+        "empty_hole_likely": true,
+        "best_parallax_shift_xy": [
+          -12,
+          -12
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Empty hole signature detected (core_edge=0.001, core_lap=0.3, rim_edge=0.000)."
+    },
+    {
+      "stencil_value": 25,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 31493,
+      "status": "PRESENT",
+      "heuristic_score": 0.7028,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        1450,
+        962,
+        191,
+        213
+      ],
+      "projected_bbox_xywh": [
+        1424,
+        971,
+        194,
+        213
+      ],
+      "evidence": {
+        "category": "NUT",
+        "primary_fragment_area_px": 32151,
+        "primary_bbox_xywh": [
+          1424,
+          971,
+          194,
+          213
+        ],
+        "gradient_ncc": 0.041,
+        "edge_recall": 0.327,
+        "gradient_ssim": 0.1222,
+        "inner_core_edge_density": 0.0623,
+        "outer_rim_edge_density": 0.0532,
+        "core_to_rim_ratio": 1.1708,
+        "center_laplacian_energy": 18.8392,
+        "hough_circle_found": true,
+        "hex_contour_score": 0.0,
+        "ring_contrast_score": 1.6333,
+        "empty_hole_likely": false,
+        "best_parallax_shift_xy": [
+          -12,
+          9
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "NUT heuristic score 0.703 >= 0.52."
+    },
+    {
+      "stencil_value": 26,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 20102,
+      "status": "PRESENT",
+      "heuristic_score": 0.6608,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        1555,
+        1931,
+        157,
+        160
+      ],
+      "projected_bbox_xywh": [
+        1558,
+        1920,
+        160,
+        160
+      ],
+      "evidence": {
+        "category": "NUT",
+        "primary_fragment_area_px": 20541,
+        "primary_bbox_xywh": [
+          1558,
+          1920,
+          160,
+          160
+        ],
+        "gradient_ncc": 0.0467,
+        "edge_recall": 0.3821,
+        "gradient_ssim": 0.1398,
+        "inner_core_edge_density": 0.0597,
+        "outer_rim_edge_density": 0.049,
+        "core_to_rim_ratio": 1.2178,
+        "center_laplacian_energy": 16.5608,
+        "hough_circle_found": true,
+        "hex_contour_score": 0.0,
+        "ring_contrast_score": 0.9421,
+        "empty_hole_likely": false,
+        "best_parallax_shift_xy": [
+          3,
+          -8
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "NUT heuristic score 0.661 >= 0.52."
+    },
+    {
+      "stencil_value": 27,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 3107,
+      "status": "PRESENT",
+      "heuristic_score": 0.7399,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        1244,
+        889,
+        36,
+        131
+      ],
+      "projected_bbox_xywh": [
+        1214,
+        903,
+        38,
+        131
+      ],
+      "evidence": {
+        "category": "NUT",
+        "primary_fragment_area_px": 3180,
+        "primary_bbox_xywh": [
+          1214,
+          903,
+          38,
+          131
+        ],
+        "gradient_ncc": 0.2407,
+        "edge_recall": 0.7561,
+        "gradient_ssim": 0.374,
+        "inner_core_edge_density": 0.091,
+        "outer_rim_edge_density": 0.1528,
+        "core_to_rim_ratio": 0.5957,
+        "center_laplacian_energy": 15.412,
+        "hough_circle_found": false,
+        "hex_contour_score": 0.0,
+        "ring_contrast_score": 1.2793,
+        "empty_hole_likely": false,
+        "best_parallax_shift_xy": [
+          -9,
+          11
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "NUT heuristic score 0.740 >= 0.52."
+    },
+    {
+      "stencil_value": 28,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 18,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.1,
+      "cad_bbox_xywh": [
+        2575,
+        659,
+        16,
+        63
+      ],
+      "projected_bbox_xywh": [
+        2581,
+        648,
+        16,
+        63
+      ],
+      "evidence": null,
+      "reason": "CAD area (18 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 29,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 0,
+      "status": "OCCLUDED_IN_CAD_VIEW",
+      "heuristic_score": null,
+      "evidence_quality": 0.0,
+      "cad_bbox_xywh": null,
+      "projected_bbox_xywh": null,
+      "evidence": null,
+      "reason": "Zero pixels in CAD segmentation mask."
+    },
+    {
+      "stencil_value": 30,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 0,
+      "status": "OCCLUDED_IN_CAD_VIEW",
+      "heuristic_score": null,
+      "evidence_quality": 0.0,
+      "cad_bbox_xywh": null,
+      "projected_bbox_xywh": null,
+      "evidence": null,
+      "reason": "Zero pixels in CAD segmentation mask."
+    },
+    {
+      "stencil_value": 31,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 0,
+      "status": "OCCLUDED_IN_CAD_VIEW",
+      "heuristic_score": null,
+      "evidence_quality": 0.0,
+      "cad_bbox_xywh": null,
+      "projected_bbox_xywh": null,
+      "evidence": null,
+      "reason": "Zero pixels in CAD segmentation mask."
+    },
+    {
+      "stencil_value": 32,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 5565,
+      "status": "PRESENT",
+      "heuristic_score": 0.7546,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        2494,
+        660,
+        97,
+        64
+      ],
+      "projected_bbox_xywh": [
+        2499,
+        659,
+        99,
+        65
+      ],
+      "evidence": {
+        "category": "NUT",
+        "primary_fragment_area_px": 5671,
+        "primary_bbox_xywh": [
+          2499,
+          659,
+          99,
+          65
+        ],
+        "gradient_ncc": 0.4479,
+        "edge_recall": 0.5735,
+        "gradient_ssim": 0.4802,
+        "inner_core_edge_density": 0.0888,
+        "outer_rim_edge_density": 0.1078,
+        "core_to_rim_ratio": 0.8241,
+        "center_laplacian_energy": 19.144,
+        "hough_circle_found": false,
+        "hex_contour_score": 0.0,
+        "ring_contrast_score": 1.1426,
+        "empty_hole_likely": false,
+        "best_parallax_shift_xy": [
+          1,
+          10
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "NUT heuristic score 0.755 >= 0.52."
+    }
+  ]
+}

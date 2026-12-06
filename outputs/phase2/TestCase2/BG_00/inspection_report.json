@@ -1,0 +1,927 @@
+{
+  "case_name": "TestCase2",
+  "real_image": "BG_00.png",
+  "registration": {
+    "success": true,
+    "method_used": "ecc_affine+ecc_homography",
+    "transform_type": "homography",
+    "working_size_wh": [
+      1000,
+      750
+    ],
+    "orb_good_matches": 45,
+    "orb_inliers": 0,
+    "inlier_ratio": 0.0,
+    "ecc_correlation": 0.6988,
+    "gradient_ncc": 0.6349,
+    "edge_overlap_score": 0.573,
+    "failure_reason": null
+  },
+  "evaluation": {
+    "evaluable_gt_count": 8,
+    "decided_count": 6,
+    "uncertain_or_other_count": 2,
+    "coverage": 0.75,
+    "confusion_matrix": {
+      "tp": 5,
+      "fp": 0,
+      "tn": 1,
+      "fn": 0
+    },
+    "false_positives": 0,
+    "false_negatives": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0
+  },
+  "mismatches": [
+    {
+      "stencil_value": 28,
+      "name": "Bolts_M8_4",
+      "category": "BOLT",
+      "ground_truth": "PRESENT",
+      "predicted": "UNCERTAIN",
+      "heuristic_score": 0.5061,
+      "reason": "BOLT heuristic score 0.506 in uncertain band (0.34, 0.52)."
+    },
+    {
+      "stencil_value": 30,
+      "name": "Bolts_M8_2",
+      "category": "BOLT",
+      "ground_truth": "ABSENT",
+      "predicted": "UNCERTAIN",
+      "heuristic_score": 0.512,
+      "reason": "BOLT heuristic score 0.512 in uncertain band (0.34, 0.52)."
+    }
+  ],
+  "components": [
+    {
+      "stencil_value": 1,
+      "name": "Side cover 2",
+      "node_id": 0,
+      "category": "PLATE",
+      "pixel_area": 0,
+      "status": "OCCLUDED_IN_CAD_VIEW",
+      "heuristic_score": null,
+      "evidence_quality": 0.0,
+      "cad_bbox_xywh": null,
+      "projected_bbox_xywh": null,
+      "evidence": null,
+      "reason": "Zero pixels in CAD segmentation mask."
+    },
+    {
+      "stencil_value": 2,
+      "name": "Side cover-1",
+      "node_id": 0,
+      "category": "PLATE",
+      "pixel_area": 543870,
+      "status": "PRESENT",
+      "heuristic_score": 0.5406,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        1038,
+        622,
+        877,
+        698
+      ],
+      "projected_bbox_xywh": [
+        1037,
+        639,
+        868,
+        691
+      ],
+      "evidence": {
+        "category": "PLATE",
+        "primary_fragment_area_px": 532962,
+        "primary_bbox_xywh": [
+          1037,
+          639,
+          868,
+          691
+        ],
+        "gradient_ncc": 0.2226,
+        "edge_recall": 0.3594,
+        "gradient_ssim": 0.531,
+        "inner_core_edge_density": 0.0,
+        "outer_rim_edge_density": 0.0058,
+        "core_to_rim_ratio": 0.0,
+        "center_laplacian_energy": 1.7196,
+        "hough_circle_found": false,
+        "hex_contour_score": 0.0,
+        "ring_contrast_score": 0.3661,
+        "empty_hole_likely": false,
+        "best_parallax_shift_xy": [
+          4,
+          8
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "PLATE heuristic score 0.541 >= 0.52."
+    },
+    {
+      "stencil_value": 3,
+      "name": "Large_washer-2",
+      "node_id": 0,
+      "category": "WASHER",
+      "pixel_area": 0,
+      "status": "OCCLUDED_IN_CAD_VIEW",
+      "heuristic_score": null,
+      "evidence_quality": 0.0,
+      "cad_bbox_xywh": null,
+      "projected_bbox_xywh": null,
+      "evidence": null,
+      "reason": "Zero pixels in CAD segmentation mask."
+    },
+    {
+      "stencil_value": 4,
+      "name": "Large_washer-3",
+      "node_id": 0,
+      "category": "WASHER",
+      "pixel_area": 40,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.1,
+      "cad_bbox_xywh": [
+        547,
+        1337,
+        39,
+        132
+      ],
+      "projected_bbox_xywh": [
+        564,
+        1339,
+        39,
+        129
+      ],
+      "evidence": null,
+      "reason": "CAD area (40 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 5,
+      "name": "Large_washer-4",
+      "node_id": 0,
+      "category": "WASHER",
+      "pixel_area": 37,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.1,
+      "cad_bbox_xywh": [
+        504,
+        435,
+        38,
+        125
+      ],
+      "projected_bbox_xywh": [
+        506,
+        449,
+        39,
+        124
+      ],
+      "evidence": null,
+      "reason": "CAD area (37 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 6,
+      "name": "Large_washer-5",
+      "node_id": 0,
+      "category": "WASHER",
+      "pixel_area": 0,
+      "status": "OCCLUDED_IN_CAD_VIEW",
+      "heuristic_score": null,
+      "evidence_quality": 0.0,
+      "cad_bbox_xywh": null,
+      "projected_bbox_xywh": null,
+      "evidence": null,
+      "reason": "Zero pixels in CAD segmentation mask."
+    },
+    {
+      "stencil_value": 7,
+      "name": "Large_washer-1",
+      "node_id": 0,
+      "category": "WASHER",
+      "pixel_area": 58,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.1,
+      "cad_bbox_xywh": [
+        547,
+        1332,
+        27,
+        136
+      ],
+      "projected_bbox_xywh": [
+        564,
+        1334,
+        28,
+        133
+      ],
+      "evidence": null,
+      "reason": "CAD area (58 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 8,
+      "name": "Small_Washer_2",
+      "node_id": 0,
+      "category": "WASHER",
+      "pixel_area": 1513,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.15,
+      "cad_bbox_xywh": [
+        534,
+        288,
+        1839,
+        1324
+      ],
+      "projected_bbox_xywh": [
+        1081,
+        1209,
+        1,
+        30
+      ],
+      "evidence": null,
+      "reason": "Primary connected fragment (30 px) too small for reliable inspection."
+    },
+    {
+      "stencil_value": 9,
+      "name": "Small_Washer_1",
+      "node_id": 0,
+      "category": "WASHER",
+      "pixel_area": 1000,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.15,
+      "cad_bbox_xywh": [
+        504,
+        413,
+        1411,
+        907
+      ],
+      "projected_bbox_xywh": [
+        1067,
+        693,
+        1,
+        32
+      ],
+      "evidence": null,
+      "reason": "Primary connected fragment (32 px) too small for reliable inspection."
+    },
+    {
+      "stencil_value": 10,
+      "name": "Nuts_M10_5",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 0,
+      "status": "OCCLUDED_IN_CAD_VIEW",
+      "heuristic_score": null,
+      "evidence_quality": 0.0,
+      "cad_bbox_xywh": null,
+      "projected_bbox_xywh": null,
+      "evidence": null,
+      "reason": "Zero pixels in CAD segmentation mask."
+    },
+    {
+      "stencil_value": 11,
+      "name": "Nuts_M10_4",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 24,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.1,
+      "cad_bbox_xywh": [
+        547,
+        1359,
+        28,
+        109
+      ],
+      "projected_bbox_xywh": [
+        564,
+        1360,
+        29,
+        107
+      ],
+      "evidence": null,
+      "reason": "CAD area (24 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 12,
+      "name": "Nuts_M10_3",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 0,
+      "status": "OCCLUDED_IN_CAD_VIEW",
+      "heuristic_score": null,
+      "evidence_quality": 0.0,
+      "cad_bbox_xywh": null,
+      "projected_bbox_xywh": null,
+      "evidence": null,
+      "reason": "Zero pixels in CAD segmentation mask."
+    },
+    {
+      "stencil_value": 13,
+      "name": "Nuts_M10_2",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 0,
+      "status": "OCCLUDED_IN_CAD_VIEW",
+      "heuristic_score": null,
+      "evidence_quality": 0.0,
+      "cad_bbox_xywh": null,
+      "projected_bbox_xywh": null,
+      "evidence": null,
+      "reason": "Zero pixels in CAD segmentation mask."
+    },
+    {
+      "stencil_value": 14,
+      "name": "Nuts_M10_1",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 60,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.1,
+      "cad_bbox_xywh": [
+        504,
+        413,
+        41,
+        147
+      ],
+      "projected_bbox_xywh": [
+        506,
+        427,
+        42,
+        146
+      ],
+      "evidence": null,
+      "reason": "CAD area (60 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 15,
+      "name": "Bolts_M10_5",
+      "node_id": 0,
+      "category": "BOLT",
+      "pixel_area": 4292,
+      "status": "PRESENT",
+      "heuristic_score": 0.5959,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        548,
+        1163,
+        1324,
+        305
+      ],
+      "projected_bbox_xywh": [
+        564,
+        1322,
+        37,
+        133
+      ],
+      "evidence": {
+        "category": "BOLT",
+        "primary_fragment_area_px": 3873,
+        "primary_bbox_xywh": [
+          564,
+          1322,
+          37,
+          133
+        ],
+        "gradient_ncc": 0.4978,
+        "edge_recall": 1.0,
+        "gradient_ssim": 0.5019,
+        "inner_core_edge_density": 0.0183,
+        "outer_rim_edge_density": 0.0712,
+        "core_to_rim_ratio": 0.2563,
+        "center_laplacian_energy": 13.3577,
+        "hough_circle_found": false,
+        "hex_contour_score": 0.0,
+        "ring_contrast_score": 0.7551,
+        "empty_hole_likely": false,
+        "best_parallax_shift_xy": [
+          -1,
+          -12
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "BOLT heuristic score 0.596 >= 0.52."
+    },
+    {
+      "stencil_value": 16,
+      "name": "Bolts_M10_4",
+      "node_id": 0,
+      "category": "BOLT",
+      "pixel_area": 1746,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.15,
+      "cad_bbox_xywh": [
+        534,
+        288,
+        1838,
+        1324
+      ],
+      "projected_bbox_xywh": [
+        1185,
+        694,
+        1,
+        16
+      ],
+      "evidence": null,
+      "reason": "Primary connected fragment (16 px) too small for reliable inspection."
+    },
+    {
+      "stencil_value": 17,
+      "name": "Bolts_M10_3",
+      "node_id": 0,
+      "category": "BOLT",
+      "pixel_area": 787,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.15,
+      "cad_bbox_xywh": [
+        539,
+        413,
+        1377,
+        908
+      ],
+      "projected_bbox_xywh": [
+        1666,
+        1315,
+        25,
+        1
+      ],
+      "evidence": null,
+      "reason": "Primary connected fragment (25 px) too small for reliable inspection."
+    },
+    {
+      "stencil_value": 18,
+      "name": "Bolts_M10_2",
+      "node_id": 0,
+      "category": "BOLT",
+      "pixel_area": 0,
+      "status": "OCCLUDED_IN_CAD_VIEW",
+      "heuristic_score": null,
+      "evidence_quality": 0.0,
+      "cad_bbox_xywh": null,
+      "projected_bbox_xywh": null,
+      "evidence": null,
+      "reason": "Zero pixels in CAD segmentation mask."
+    },
+    {
+      "stencil_value": 19,
+      "name": "Bolts_M10_1",
+      "node_id": 0,
+      "category": "BOLT",
+      "pixel_area": 4752,
+      "status": "PRESENT",
+      "heuristic_score": 0.5956,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        505,
+        413,
+        81,
+        1055
+      ],
+      "projected_bbox_xywh": [
+        503,
+        438,
+        42,
+        146
+      ],
+      "evidence": {
+        "category": "BOLT",
+        "primary_fragment_area_px": 4590,
+        "primary_bbox_xywh": [
+          503,
+          438,
+          42,
+          146
+        ],
+        "gradient_ncc": 0.423,
+        "edge_recall": 0.5622,
+        "gradient_ssim": 0.4434,
+        "inner_core_edge_density": 0.0244,
+        "outer_rim_edge_density": 0.0749,
+        "core_to_rim_ratio": 0.3253,
+        "center_laplacian_energy": 23.4255,
+        "hough_circle_found": false,
+        "hex_contour_score": 0.0,
+        "ring_contrast_score": 1.1147,
+        "empty_hole_likely": false,
+        "best_parallax_shift_xy": [
+          -4,
+          11
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "BOLT heuristic score 0.596 >= 0.52."
+    },
+    {
+      "stencil_value": 20,
+      "name": "Nuts_M8_6",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 0,
+      "status": "OCCLUDED_IN_CAD_VIEW",
+      "heuristic_score": null,
+      "evidence_quality": 0.0,
+      "cad_bbox_xywh": null,
+      "projected_bbox_xywh": null,
+      "evidence": null,
+      "reason": "Zero pixels in CAD segmentation mask."
+    },
+    {
+      "stencil_value": 21,
+      "name": "Nuts_M8_5",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 66,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.1,
+      "cad_bbox_xywh": [
+        1080,
+        1167,
+        116,
+        134
+      ],
+      "projected_bbox_xywh": [
+        1083,
+        1171,
+        114,
+        132
+      ],
+      "evidence": null,
+      "reason": "CAD area (66 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 22,
+      "name": "Nuts_M8_4",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 122,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.1,
+      "cad_bbox_xywh": [
+        539,
+        414,
+        1333,
+        881
+      ],
+      "projected_bbox_xywh": [
+        540,
+        428,
+        1323,
+        869
+      ],
+      "evidence": null,
+      "reason": "CAD area (122 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 23,
+      "name": "Nuts_M8_3",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 129,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.1,
+      "cad_bbox_xywh": [
+        580,
+        650,
+        613,
+        812
+      ],
+      "projected_bbox_xywh": [
+        595,
+        659,
+        592,
+        802
+      ],
+      "evidence": null,
+      "reason": "CAD area (129 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 24,
+      "name": "Nuts_M8_2",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 2267,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.15,
+      "cad_bbox_xywh": [
+        535,
+        288,
+        1837,
+        1324
+      ],
+      "projected_bbox_xywh": [
+        1789,
+        1314,
+        26,
+        1
+      ],
+      "evidence": null,
+      "reason": "Primary connected fragment (26 px) too small for reliable inspection."
+    },
+    {
+      "stencil_value": 25,
+      "name": "Nuts_M8_1",
+      "node_id": 0,
+      "category": "NUT",
+      "pixel_area": 30,
+      "status": "LOW_VISIBILITY",
+      "heuristic_score": null,
+      "evidence_quality": 0.1,
+      "cad_bbox_xywh": [
+        540,
+        429,
+        6,
+        119
+      ],
+      "projected_bbox_xywh": [
+        541,
+        443,
+        8,
+        118
+      ],
+      "evidence": null,
+      "reason": "CAD area (30 px) below minimum visibility threshold."
+    },
+    {
+      "stencil_value": 26,
+      "name": "Bolts_M8_6",
+      "node_id": 0,
+      "category": "BOLT",
+      "pixel_area": 0,
+      "status": "OCCLUDED_IN_CAD_VIEW",
+      "heuristic_score": null,
+      "evidence_quality": 0.0,
+      "cad_bbox_xywh": null,
+      "projected_bbox_xywh": null,
+      "evidence": null,
+      "reason": "Zero pixels in CAD segmentation mask."
+    },
+    {
+      "stencil_value": 27,
+      "name": "Bolts_M8_5",
+      "node_id": 0,
+      "category": "BOLT",
+      "pixel_area": 0,
+      "status": "OCCLUDED_IN_CAD_VIEW",
+      "heuristic_score": null,
+      "evidence_quality": 0.0,
+      "cad_bbox_xywh": null,
+      "projected_bbox_xywh": null,
+      "evidence": null,
+      "reason": "Zero pixels in CAD segmentation mask."
+    },
+    {
+      "stencil_value": 28,
+      "name": "Bolts_M8_4",
+      "node_id": 0,
+      "category": "BOLT",
+      "pixel_area": 11937,
+      "status": "UNCERTAIN",
+      "heuristic_score": 0.5061,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        580,
+        1167,
+        616,
+        290
+      ],
+      "projected_bbox_xywh": [
+        1094,
+        1173,
+        115,
+        133
+      ],
+      "evidence": {
+        "category": "BOLT",
+        "primary_fragment_area_px": 11476,
+        "primary_bbox_xywh": [
+          1094,
+          1173,
+          115,
+          133
+        ],
+        "gradient_ncc": 0.0475,
+        "edge_recall": 0.3954,
+        "gradient_ssim": 0.0866,
+        "inner_core_edge_density": 0.0338,
+        "outer_rim_edge_density": 0.1028,
+        "core_to_rim_ratio": 0.3287,
+        "center_laplacian_energy": 29.4174,
+        "hough_circle_found": true,
+        "hex_contour_score": 0.0,
+        "ring_contrast_score": 0.4904,
+        "empty_hole_likely": false,
+        "best_parallax_shift_xy": [
+          12,
+          2
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "BOLT heuristic score 0.506 in uncertain band (0.34, 0.52)."
+    },
+    {
+      "stencil_value": 29,
+      "name": "Bolts_M8_3",
+      "node_id": 0,
+      "category": "BOLT",
+      "pixel_area": 11617,
+      "status": "PRESENT",
+      "heuristic_score": 0.6947,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        540,
+        423,
+        1332,
+        872
+      ],
+      "projected_bbox_xywh": [
+        1744,
+        1175,
+        118,
+        130
+      ],
+      "evidence": {
+        "category": "BOLT",
+        "primary_fragment_area_px": 11359,
+        "primary_bbox_xywh": [
+          1744,
+          1175,
+          118,
+          130
+        ],
+        "gradient_ncc": 0.1589,
+        "edge_recall": 0.6833,
+        "gradient_ssim": 0.2002,
+        "inner_core_edge_density": 0.0692,
+        "outer_rim_edge_density": 0.1082,
+        "core_to_rim_ratio": 0.6395,
+        "center_laplacian_energy": 32.3895,
+        "hough_circle_found": true,
+        "hex_contour_score": 0.0,
+        "ring_contrast_score": 0.6422,
+        "empty_hole_likely": false,
+        "best_parallax_shift_xy": [
+          -1,
+          8
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "BOLT heuristic score 0.695 >= 0.52."
+    },
+    {
+      "stencil_value": 30,
+      "name": "Bolts_M8_2",
+      "node_id": 0,
+      "category": "BOLT",
+      "pixel_area": 12172,
+      "status": "UNCERTAIN",
+      "heuristic_score": 0.512,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        1073,
+        651,
+        120,
+        136
+      ],
+      "projected_bbox_xywh": [
+        1060,
+        672,
+        119,
+        135
+      ],
+      "evidence": {
+        "category": "BOLT",
+        "primary_fragment_area_px": 11881,
+        "primary_bbox_xywh": [
+          1060,
+          672,
+          119,
+          135
+        ],
+        "gradient_ncc": -0.0292,
+        "edge_recall": 0.1008,
+        "gradient_ssim": 0.0968,
+        "inner_core_edge_density": 0.0361,
+        "outer_rim_edge_density": 0.0434,
+        "core_to_rim_ratio": 0.8319,
+        "center_laplacian_energy": 10.3321,
+        "hough_circle_found": true,
+        "hex_contour_score": 0.0,
+        "ring_contrast_score": 1.7485,
+        "empty_hole_likely": false,
+        "best_parallax_shift_xy": [
+          -8,
+          12
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "BOLT heuristic score 0.512 in uncertain band (0.34, 0.52)."
+    },
+    {
+      "stencil_value": 31,
+      "name": "Bolts_M8_1",
+      "node_id": 0,
+      "category": "BOLT",
+      "pixel_area": 12333,
+      "status": "ABSENT",
+      "heuristic_score": 0.28,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        1766,
+        658,
+        123,
+        134
+      ],
+      "projected_bbox_xywh": [
+        1741,
+        675,
+        123,
+        134
+      ],
+      "evidence": {
+        "category": "BOLT",
+        "primary_fragment_area_px": 12237,
+        "primary_bbox_xywh": [
+          1741,
+          675,
+          123,
+          134
+        ],
+        "gradient_ncc": 0.0011,
+        "edge_recall": 0.0993,
+        "gradient_ssim": 0.0927,
+        "inner_core_edge_density": 0.0084,
+        "outer_rim_edge_density": 0.0505,
+        "core_to_rim_ratio": 0.1669,
+        "center_laplacian_energy": 5.954,
+        "hough_circle_found": true,
+        "hex_contour_score": 0.0,
+        "ring_contrast_score": 3.3332,
+        "empty_hole_likely": true,
+        "best_parallax_shift_xy": [
+          -12,
+          12
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "Empty hole signature detected (core_edge=0.008, core_lap=6.0, rim_edge=0.050)."
+    },
+    {
+      "stencil_value": 32,
+      "name": "Box",
+      "node_id": 0,
+      "category": "PLATE",
+      "pixel_area": 1683406,
+      "status": "PRESENT",
+      "heuristic_score": 0.6827,
+      "evidence_quality": 1.0,
+      "cad_bbox_xywh": [
+        535,
+        288,
+        1837,
+        1324
+      ],
+      "projected_bbox_xywh": [
+        534,
+        302,
+        1821,
+        1306
+      ],
+      "evidence": {
+        "category": "PLATE",
+        "primary_fragment_area_px": 1648849,
+        "primary_bbox_xywh": [
+          534,
+          302,
+          1821,
+          1306
+        ],
+        "gradient_ncc": 0.4918,
+        "edge_recall": 0.1741,
+        "gradient_ssim": 0.6801,
+        "inner_core_edge_density": 0.0,
+        "outer_rim_edge_density": 0.0063,
+        "core_to_rim_ratio": 0.0,
+        "center_laplacian_energy": 2.2175,
+        "hough_circle_found": false,
+        "hex_contour_score": 0.0,
+        "ring_contrast_score": 0.2217,
+        "empty_hole_likely": false,
+        "best_parallax_shift_xy": [
+          0,
+          0
+        ],
+        "alpha_non_opaque_fraction": 0.0
+      },
+      "reason": "PLATE heuristic score 0.683 >= 0.52."
+    }
+  ]
+}

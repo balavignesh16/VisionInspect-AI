@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "method_used": "ecc_affine",
+  "transform_type": "affine",
+  "working_size_wh": [
+    1000,
+    750
+  ],
+  "orb_good_matches": 13,
+  "orb_inliers": 4,
+  "inlier_ratio": 0.3077,
+  "ecc_correlation": 0.657,
+  "gradient_ncc": 0.547,
+  "edge_overlap_score": 0.6936,
+  "failure_reason": null
+}
